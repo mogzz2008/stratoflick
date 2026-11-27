@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My STRATOFLICK stat card</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <style>
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; font-family: "Segoe UI", system-ui, sans-serif; color: #eef8ff; background: radial-gradient(ellipse at 50% 0%, #1767c9, #07163a 65%, #020611); }
+    .card { width: min(92vw, 460px); padding: 28px; border-radius: 24px; background: rgba(4,16,42,.7); border: 1px solid rgba(127,227,255,.4); box-shadow: 0 20px 60px rgba(0,0,0,.4); }
+    h1 { margin: 0; font-style: italic; font-weight: 900; font-size: 40px; } h1 span { color: #7fe3ff; }
+    .who { display: flex; justify-content: space-between; align-items: baseline; margin-top: 14px; }
+    .ini { font-size: 44px; font-weight: 900; letter-spacing: 8px; } .day { opacity: .7; }
+    .score { font-size: 64px; font-weight: 900; font-variant-numeric: tabular-nums; } .rank { color: #ffe27a; font-weight: 900; font-size: 26px; letter-spacing: 5px; font-style: italic; }
+    .bar { margin: 12px 0; } .bar label { display: flex; justify-content: space-between; font-weight: 700; letter-spacing: 2px; font-size: 14px; }
+    .bar div { height: 12px; border-radius: 6px; background: rgba(255,255,255,.12); overflow: hidden; } .bar i { display: block; height: 100%; background: linear-gradient(90deg, #36b6ff, #7fe3ff); }
+    .facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 16px; text-align: center; } .facts b { display: block; font-size: 22px; } .facts span { font-size: 12px; opacity: .7; letter-spacing: 1px; }
+    .err { text-align: center; }
+  </style>
+</head>
+<body>
+  <div class="card" id="card"></div>
+  <script type="module" src="src/card.js"></script>
+</body>
+</html>

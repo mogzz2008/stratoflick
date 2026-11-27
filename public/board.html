@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>STRATOFLICK · Live booth leaderboard</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="board.css">
+</head>
+<body>
+  <!-- Open this on a second monitor attached to the booth PC. It reads the same offline localStorage board. -->
+  <header><h1>STRATO<span>FLICK</span></h1><div class="live"><i></i>LIVE · <span id="day"></span></div></header>
+  <main>
+    <section><h2>TODAY'S TOP 10</h2><ol id="today"></ol></section>
+    <section class="side"><h2>ALL-TIME TOP 5</h2><ol id="all"></ol>
+      <div class="how"><h2>THE TRIAL</h2><p><b>FLICK</b> orbs fast · <b>TRACK</b> the wisp · <b>STORM</b>: hit blue &amp; gold, never red.</p><p>90 seconds. Beat the top score.</p></div>
+    </section>
+  </main>
+  <footer id="updated"></footer>
+  <script type="module" src="src/board.js"></script>
+</body>
+</html>

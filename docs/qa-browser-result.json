@@ -1,0 +1,42 @@
+{
+  "when": "2026-11-27T09:29:56.948Z",
+  "passed": 22,
+  "failed": 0,
+  "soak": {
+    "sessions": 25,
+    "seconds": 31,
+    "heapMB0": 0.8,
+    "heapMB1": 1.5,
+    "nodes0": 290,
+    "nodes1": 339,
+    "entries": 25,
+    "particlesMax": 600
+  },
+  "fps": {
+    "flick": 60
+  },
+  "results": [
+    "ok - title screen renders with logo, three trials, call to action and today board",
+    "ok - idle title falls into the self-playing attract loop after 20 s",
+    "ok - a real mouse click on the attract screen starts a game with a 3-2-1 countdown",
+    "ok - a real mouse click on an orb scores points (pointer -> canvas mapping)",
+    "ok - FLICK trial: orbs, combo meter, floating score, HUD timer",
+    "ok - TRACK trial: wisp appears and tracking accumulates",
+    "ok - STORM trial: decoys and orbs mixed, lightning sky",
+    "ok - run ends on time and the results screen shows score, rank, radar, stats and coach tip",
+    "ok - initials typed on a real keyboard + Enter save to the board with a QR stat card",
+    "ok - stat card page (what the QR opens) renders the player card on a phone",
+    "ok - second-monitor board shows the new score",
+    "ok - NEXT PLAYER (real click) resets to a clean title with the score on the board",
+    "ok - board updates live (storage event) when another player finishes",
+    "ok - instant reset: Escape mid-run returns to a fresh title in one frame",
+    "ok - mute toggle (M) persists across reloads",
+    "ok - leaderboard survives a reload (offline localStorage)",
+    "ok - touch: a finger tap on an orb scores (tablet/touchscreen booths)",
+    "ok - gamepad: A button starts a run and stick moves the crosshair (mocked Gamepad API)",
+    "ok - responsive letterboxing: 16:9 stage fits 1080p, 1366x768, 4:3 and portrait phone",
+    "ok - sustained use: 25 back-to-back full sessions with no leaks, errors or slowdown",
+    "ok - real-time frame rate holds during the busiest trial (requestAnimationFrame loop)",
+    "ok - zero console errors or uncaught page errors across every flow"
+  ]
+}

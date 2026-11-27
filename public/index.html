@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>STRATOFLICK · 90-second sky-arena aim trial</title>
+  <meta name="description" content="A booth-ready 90-second aim, tracking and target-discipline trial with an offline local leaderboard.">
+  <meta name="theme-color" content="#07163a">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="stage" data-screen="title">
+    <canvas id="game" width="1280" height="720" aria-label="STRATOFLICK game area"></canvas>
+
+    <section id="title" class="overlay">
+      <div class="brand">
+        <div class="kicker">BOOTH TRIAL · 90 SECONDS · 3 SKILLS</div>
+        <h1>STRATO<span>FLICK</span></h1>
+        <p class="tag">How sharp is your aim above the clouds?</p>
+      </div>
+      <ol class="trials">
+        <li><b>1 · FLICK</b><span>Click the orbs. Faster = more points.</span></li>
+        <li><b>2 · TRACK</b><span>Keep your crosshair on the wisp.</span></li>
+        <li><b>3 · STORM</b><span>Hit blue and gold. Never red.</span></li>
+      </ol>
+      <div class="cta pulse">CLICK ANYWHERE TO PLAY</div>
+      <aside class="board"><h2>TODAY'S TOP 5</h2><ol id="titleBoard"></ol></aside>
+      <footer>Mouse · touch · gamepad · <kbd>M</kbd> sound · <kbd>F</kbd> fullscreen</footer>
+    </section>
+
+    <section id="attract" class="overlay" hidden>
+      <div class="demo-tag">DEMO RUN</div>
+      <aside class="board"><h2>TODAY'S TOP 8</h2><ol id="attractBoard"></ol></aside>
+      <div class="attract-cta"><h1>STRATO<span>FLICK</span></h1><div class="cta pulse">CLICK ANYWHERE TO PLAY</div><div id="attractBest" class="best"></div></div>
+    </section>
+
+    <section id="results" class="overlay" hidden>
+      <div class="res-left">
+        <div class="kicker">RUN COMPLETE</div>
+        <div id="rScore" class="big">0</div>
+        <div id="rRank" class="rank">DRIZZLE</div>
+        <div id="rStages" class="stages"></div>
+        <dl id="rStats" class="stats"></dl>
+      </div>
+      <canvas id="radar" width="380" height="340" aria-label="Skill profile"></canvas>
+      <div class="tip"><b id="rTipSkill">COACH TIP</b><span id="rTip"></span></div>
+      <div class="res-right">
+        <div id="entry">
+          <p id="rPlace">Enter your initials:</p>
+          <div id="initials">
+            <div class="slot"><button class="up" aria-label="Next letter">▲</button><button class="ch">A</button><button class="dn" aria-label="Previous letter">▼</button></div>
+            <div class="slot"><button class="up" aria-label="Next letter">▲</button><button class="ch">A</button><button class="dn" aria-label="Previous letter">▼</button></div>
+            <div class="slot"><button class="up" aria-label="Next letter">▲</button><button class="ch">A</button><button class="dn" aria-label="Previous letter">▼</button></div>
+          </div>
+          <button id="ok" class="btn primary">SAVE SCORE</button>
+          <button id="skip" class="btn ghost">SKIP</button>
+          <p class="hint">Type letters or use ▲▼, then Enter</p>
+        </div>
+        <div id="saved" hidden>
+          <div id="sPlace" class="place">#1 TODAY</div>
+          <div id="sAll" class="sub"></div>
+          <canvas id="qr" width="168" height="168" aria-label="QR code for your stat card"></canvas>
+          <p class="sub">Scan for your stat card</p>
+          <button id="next" class="btn primary big-btn">NEXT PLAYER ▶</button>
+        </div>
+        <p id="autoReset" class="auto"></p>
+      </div>
+    </section>
+
+    <button id="mute" class="chip" aria-pressed="false">SOUND ON</button>
+    <div id="staff" aria-hidden="true"></div>
+    <div id="toast" hidden></div>
+    <div id="debug" hidden></div>
+  </div>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>

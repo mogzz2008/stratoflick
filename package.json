@@ -1,0 +1,24 @@
+{
+  "name": "stratoflick",
+  "version": "1.0.0",
+  "private": true,
+  "description": "STRATOFLICK: a 90-second sky-arena aim and reflex trial built for event booths (Cloud9 x JetBrains Sky's The Limit Hackathon 2026, Category 3).",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "test": "node --test \"tests/*.test.mjs\"",
+    "lint": "eslint . --max-warnings=0",
+    "serve": "node scripts/serve.mjs",
+    "balance": "node scripts/balance.mjs",
+    "qa:browser": "node scripts/qa-browser.mjs",
+    "check": "npm run lint && npm test && npm run qa:browser"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "eslint": "^9.39.5",
+    "globals": "^15.15.0",
+    "jsqr": "^1.4.0",
+    "puppeteer-core": "^24.43.1",
+    "qrcode-generator": "^2.0.4"
+  }
+}

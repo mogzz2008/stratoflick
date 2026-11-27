@@ -1,0 +1,11 @@
+node_modules/
+.idea/workspace.xml
+.idea/shelf/
+.idea/usage.statistics.xml
+video/frames/
+video/*.wav
+video/*.mp3
+video/clips/
+*.log
+# internal hand-off notes (kept local, not for the public repo)
+docs/SUBMISSION.md

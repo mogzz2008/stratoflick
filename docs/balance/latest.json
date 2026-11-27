@@ -1,0 +1,166 @@
+{
+  "baseline": {
+    "novice": {
+      "runs": 100,
+      "p10": 4292,
+      "median": 5729,
+      "p90": 6953,
+      "min": 3283,
+      "max": 8745,
+      "cv": 0.18,
+      "accuracy": 46.2,
+      "reactionMs": 1418,
+      "tracking": 11.2,
+      "discipline": 71.7,
+      "bestCombo": 4.9,
+      "stageShare": [
+        0.643,
+        0.273,
+        0.084
+      ],
+      "maxSeconds": 93.06666666666666
+    },
+    "casual": {
+      "runs": 100,
+      "p10": 14142,
+      "median": 16771,
+      "p90": 19697,
+      "min": 11282,
+      "max": 30644,
+      "cv": 0.156,
+      "accuracy": 72,
+      "reactionMs": 1006,
+      "tracking": 20.6,
+      "discipline": 76.4,
+      "bestCombo": 11.1,
+      "stageShare": [
+        0.535,
+        0.174,
+        0.29
+      ],
+      "maxSeconds": 93.06666666666666
+    },
+    "regular": {
+      "runs": 100,
+      "p10": 30240,
+      "median": 38811,
+      "p90": 50967,
+      "min": 26266,
+      "max": 75031,
+      "cv": 0.223,
+      "accuracy": 88.2,
+      "reactionMs": 678,
+      "tracking": 36.4,
+      "discipline": 86.7,
+      "bestCombo": 22.2,
+      "stageShare": [
+        0.457,
+        0.198,
+        0.345
+      ],
+      "maxSeconds": 93.06666666666666
+    },
+    "pro": {
+      "runs": 100,
+      "p10": 83251,
+      "median": 119867,
+      "p90": 152919,
+      "min": 67826,
+      "max": 186694,
+      "cv": 0.228,
+      "accuracy": 97,
+      "reactionMs": 484,
+      "tracking": 55.1,
+      "discipline": 95.8,
+      "bestCombo": 56.6,
+      "stageShare": [
+        0.305,
+        0.378,
+        0.316
+      ],
+      "maxSeconds": 93.06666666666666
+    }
+  },
+  "current": {
+    "novice": {
+      "runs": 100,
+      "p10": 11334,
+      "median": 12687,
+      "p90": 14266,
+      "min": 8390,
+      "max": 16019,
+      "cv": 0.099,
+      "accuracy": 51,
+      "reactionMs": 1413,
+      "tracking": 19.3,
+      "discipline": 73.2,
+      "bestCombo": 5.5,
+      "stageShare": [
+        0.48,
+        0.33,
+        0.19
+      ],
+      "maxSeconds": 93.06666666666666
+    },
+    "casual": {
+      "runs": 100,
+      "p10": 21080,
+      "median": 23446,
+      "p90": 26207,
+      "min": 19161,
+      "max": 30017,
+      "cv": 0.095,
+      "accuracy": 72.4,
+      "reactionMs": 980,
+      "tracking": 31.2,
+      "discipline": 74,
+      "bestCombo": 11,
+      "stageShare": [
+        0.451,
+        0.291,
+        0.258
+      ],
+      "maxSeconds": 93.06666666666666
+    },
+    "regular": {
+      "runs": 100,
+      "p10": 36752,
+      "median": 45049,
+      "p90": 57128,
+      "min": 31611,
+      "max": 68190,
+      "cv": 0.174,
+      "accuracy": 88.6,
+      "reactionMs": 664,
+      "tracking": 47.5,
+      "discipline": 86.7,
+      "bestCombo": 25.2,
+      "stageShare": [
+        0.367,
+        0.367,
+        0.267
+      ],
+      "maxSeconds": 93.06666666666666
+    },
+    "pro": {
+      "runs": 100,
+      "p10": 72731,
+      "median": 82616,
+      "p90": 91694,
+      "min": 54457,
+      "max": 100071,
+      "cv": 0.096,
+      "accuracy": 96.9,
+      "reactionMs": 475,
+      "tracking": 57,
+      "discipline": 94.7,
+      "bestCombo": 62.5,
+      "stageShare": [
+        0.308,
+        0.411,
+        0.281
+      ],
+      "maxSeconds": 93.06666666666666
+    }
+  }
+}

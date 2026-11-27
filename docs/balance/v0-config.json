@@ -1,0 +1,90 @@
+{
+  "TUNING": {
+    "flick": {
+      "spawnEvery": [
+        0.85,
+        0.5
+      ],
+      "radius": [
+        44,
+        27
+      ],
+      "life": [
+        2.3,
+        1.45
+      ],
+      "maxAlive": [
+        2,
+        3
+      ],
+      "minDist": 240
+    },
+    "track": {
+      "radius": [
+        50,
+        34
+      ],
+      "speed": [
+        170,
+        330
+      ],
+      "turnEvery": [
+        1.3,
+        0.7
+      ],
+      "popTime": [
+        1.1,
+        1.3
+      ],
+      "maxAlive": [
+        1,
+        2
+      ]
+    },
+    "storm": {
+      "spawnEvery": [
+        0.72,
+        0.42
+      ],
+      "radius": [
+        40,
+        25
+      ],
+      "life": [
+        2,
+        1.25
+      ],
+      "maxAlive": [
+        3,
+        5
+      ],
+      "decoyChance": [
+        0.22,
+        0.38
+      ],
+      "goldChance": 0.07,
+      "goldLife": 0.95,
+      "goldRadius": 22,
+      "decoyRadius": [
+        44,
+        34
+      ],
+      "minDist": 160
+    },
+    "shrinkTo": 0.55
+  },
+  "SCORE": {
+    "hit": 100,
+    "bullseyeFrac": 0.35,
+    "bullseye": 50,
+    "speedBonus": 120,
+    "trackPerSec": 160,
+    "trackPop": 200,
+    "gold": 600,
+    "decoyPenalty": 300,
+    "comboStep": 5,
+    "maxMult": 8,
+    "trackGrace": 0.6,
+    "trackHitbox": 1.0
+  }
+}
