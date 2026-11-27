@@ -4,7 +4,7 @@
 
 Built for **Cloud9 x JetBrains: Sky's The Limit Hackathon 2026, Category 3 (Event Mini Game)**, using **IntelliJ IDEA**.
 
-- **Play:** `https://<your-github-user>.github.io/stratoflick/` (static site, no login, no backend)
+- **Play:** `https://mogzz2008.github.io/stratoflick/` (static site, no login, no backend)
 - **Booth leaderboard (second monitor):** `.../stratoflick/board.html`
 - **Demo video:** `docs/demo/demo.mp4` (2:42, narrated, captions burned in)
 - **How we built it (JetBrains + AI workflow story):** [`docs/AI_WORKFLOW_STORY.md`](docs/AI_WORKFLOW_STORY.md)
