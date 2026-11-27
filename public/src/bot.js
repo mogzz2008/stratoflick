@@ -11,10 +11,13 @@ export const PROFILES = {
 };
 
 /**
- * @param {keyof typeof PROFILES | typeof PROFILES.novice} profile
+ * @typedef {{reaction:number, aimErr:number, handTau:number, trackLag:number, impulsive:number, misclick:number, gold:number}} BotProfile
+ * @typedef {'novice'|'casual'|'regular'|'pro'} ProfileName
+ * @param {ProfileName | BotProfile} profile
  * @param {number} [seed]
  */
 export function createBot(profile = 'regular', seed = 1) {
+  /** @type {BotProfile} */
   const p = typeof profile === 'string' ? PROFILES[profile] : profile;
   const rnd = mulberry32(seed);
   /** @type {Map<number, {seenAt:number, ox:number, oy:number, avoid:boolean}>} */
@@ -23,7 +26,8 @@ export function createBot(profile = 'regular', seed = 1) {
 
   /**
    * Decide this frame's input.
-   * @param {import('./sim.js').Game} g @param {number} dt
+   * @param {import('./sim.js').Game} g
+   * @param {number} dt
    * @returns {import('./sim.js').Input}
    */
   return function act(g, dt) {
@@ -78,8 +82,10 @@ export function createBot(profile = 'regular', seed = 1) {
 
 /**
  * Play a whole run headlessly and return the final game.
+ * @param {import('./sim.js').Game} g
  * @param {(g: import('./sim.js').Game, dt: number) => import('./sim.js').Input} act
- * @param {import('./sim.js').Game} g @param {(g: any, dt: number, input: any) => any} stepFn
+ * @param {(g: import('./sim.js').Game, dt: number, input: import('./sim.js').Input) => unknown} stepFn
+ * @param {number} [dt]
  */
 export function playRun(g, act, stepFn, dt = 1 / 60) {
   let frames = 0;

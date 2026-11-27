@@ -33,7 +33,7 @@ export const TUNING = {
 
 export const SCORE = {
   hit: 170,
-  /** Extra points for a hit within this fraction of the radius from the centre. */
+  /** Extra points for a hit within this fraction of the radius from the center. */
   bullseyeFrac: 0.35,
   bullseye: 50,
   /** Up to this much extra for hitting instantly, falling linearly to 0 at the end of the target's life. */

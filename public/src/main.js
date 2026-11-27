@@ -27,9 +27,39 @@ const fx = createFx();
 const channel = 'BroadcastChannel' in window ? new BroadcastChannel('stratoflick') : null;
 
 const $ = (sel) => /** @type {HTMLElement} */ (document.querySelector(sel));
-const canvas = /** @type {HTMLCanvasElement} */ ($('#game'));
+/** Every DOM node the game touches, looked up once at startup. */
+const ui = {
+  attractBest: $('#attractBest'),
+  attractBoard: $('#attractBoard'),
+  autoReset: $('#autoReset'),
+  debug: $('#debug'),
+  entry: $('#entry'),
+  game: $('#game'),
+  mute: $('#mute'),
+  next: $('#next'),
+  ok: $('#ok'),
+  qr: $('#qr'),
+  rPlace: $('#rPlace'),
+  rRank: $('#rRank'),
+  rScore: $('#rScore'),
+  rStages: $('#rStages'),
+  rStats: $('#rStats'),
+  rTip: $('#rTip'),
+  rTipSkill: $('#rTipSkill'),
+  radar: $('#radar'),
+  results: $('#results'),
+  sAll: $('#sAll'),
+  sPlace: $('#sPlace'),
+  saved: $('#saved'),
+  skip: $('#skip'),
+  staff: $('#staff'),
+  stage: $('#stage'),
+  titleBoard: $('#titleBoard'),
+  toast: $('#toast'),
+};
+const canvas = /** @type {HTMLCanvasElement} */ (ui.game);
 const ctx = /** @type {CanvasRenderingContext2D} */ (canvas.getContext('2d', { alpha: false }));
-const stageEl = $('#stage');
+const stageEl = ui.stage;
 
 // ---------- layout: fixed 1280x720 logical stage, letterboxed to any booth display ----------
 function fit() {
@@ -114,19 +144,19 @@ function pollGamepad(dt) {
 
 // Hidden staff corner for touch-only booths: hold the top-right corner for 3 seconds to reset.
 let staffHold = /** @type {ReturnType<typeof setTimeout> | null} */ (null);
-$('#staff').addEventListener('pointerdown', () => { staffHold = setTimeout(() => actions.push('reset'), 3000); });
-$('#staff').addEventListener('pointerup', () => { if (staffHold) clearTimeout(staffHold); });
+ui.staff.addEventListener('pointerdown', () => { staffHold = setTimeout(() => actions.push('reset'), 3000); });
+ui.staff.addEventListener('pointerup', () => { if (staffHold) clearTimeout(staffHold); });
 let clearArmed = 0;
 function staffClear() {
   if (Date.now() - clearArmed < 3000) { leaderboard.clearToday(); broadcast(); renderBoards(); toast("Today's board cleared"); clearArmed = 0; } else { clearArmed = Date.now(); toast("Press Shift+X again to clear today's board"); }
 }
-function toggleFullscreen() { if (document.fullscreenElement) document.exitFullscreen(); else document.documentElement.requestFullscreen?.().catch(() => {}); }
-function setMute(m) { $('#mute').textContent = m ? 'SOUND OFF' : 'SOUND ON'; $('#mute').setAttribute('aria-pressed', String(m)); }
-$('#mute').addEventListener('click', (e) => { e.stopPropagation(); setMute(audio.toggleMute()); });
-$('#mute').addEventListener('pointerdown', (e) => e.stopPropagation());
+function toggleFullscreen() { if (document.fullscreenElement) document.exitFullscreen().catch(() => {}); else document.documentElement.requestFullscreen?.().catch(() => {}); }
+function setMute(m) { ui.mute.textContent = m ? 'SOUND OFF' : 'SOUND ON'; ui.mute.setAttribute('aria-pressed', String(m)); }
+ui.mute.addEventListener('click', (e) => { e.stopPropagation(); setMute(audio.toggleMute()); });
+ui.mute.addEventListener('pointerdown', (e) => e.stopPropagation());
 setMute(audio.muted);
 let toastTimer = 0;
-function toast(msg) { const t = $('#toast'); t.textContent = msg; t.hidden = false; clearTimeout(toastTimer); toastTimer = window.setTimeout(() => { t.hidden = true; }, 2500); }
+function toast(msg) { const t = ui.toast; t.textContent = msg; t.hidden = false; clearTimeout(toastTimer); toastTimer = window.setTimeout(() => { t.hidden = true; }, 2500); }
 const broadcast = () => channel?.postMessage({ type: 'board' });
 
 // ---------- DOM overlays ----------
@@ -141,10 +171,10 @@ function boardRows(list, n) {
 }
 function renderBoards() {
   const today = leaderboard.today(KIOSK.boardSize);
-  $('#titleBoard').innerHTML = boardRows(today, 5);
-  $('#attractBoard').innerHTML = boardRows(today, 8);
+  ui.titleBoard.innerHTML = boardRows(today, 5);
+  ui.attractBoard.innerHTML = boardRows(today, 8);
   const best = today[0];
-  $('#attractBest').textContent = best ? `TODAY'S BEST: ${best.initials} ${fmt(best.score)}` : 'NO SCORES YET TODAY: BE THE FIRST';
+  ui.attractBest.textContent = best ? `TODAY'S BEST: ${best.initials} ${fmt(best.score)}` : 'NO SCORES YET TODAY: BE THE FIRST';
 }
 
 function showScreen(name) {
@@ -204,20 +234,20 @@ function drawQr(cv, text) {
 function showResults() {
   const s = /** @type {NonNullable<typeof kiosk.state.summary>} */ (kiosk.state.summary);
   countUp = { t: 0, to: s.score };
-  $('#rScore').textContent = '0';
-  $('#rRank').textContent = s.rank;
-  $('#rStats').innerHTML = [
+  ui.rScore.textContent = '0';
+  ui.rRank.textContent = s.rank;
+  ui.rStats.innerHTML = [
     ['Accuracy', `${s.accuracy}%`], ['Avg reaction', s.reactionMs ? `${s.reactionMs} ms` : '-'], ['Tracking', `${s.trackingPct}%`],
     ['Discipline', `${s.disciplinePct}%`], ['Best streak', String(s.bestCombo)], ['Bullseyes', String(s.bullseyes)],
   ].map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('');
-  $('#rStages').innerHTML = STAGES.map((st, i) => `<span>${st.name} <b>${fmt(s.stageScores[i])}</b></span>`).join('');
-  drawRadar(/** @type {HTMLCanvasElement} */ ($('#radar')), s.skills);
+  ui.rStages.innerHTML = STAGES.map((st, i) => `<span>${st.name} <b>${fmt(s.stageScores[i])}</b></span>`).join('');
+  drawRadar(/** @type {HTMLCanvasElement} */ (ui.radar), s.skills);
   const tip = coachTip(s);
-  $('#rTip').textContent = tip.tip;
-  $('#rTipSkill').textContent = `COACH TIP · ${tip.skill.toUpperCase()}`;
-  $('#rPlace').textContent = `That's #${kiosk.state.previewPlace} today. Enter your initials:`;
-  $('#entry').hidden = false;
-  $('#saved').hidden = true;
+  ui.rTip.textContent = tip.tip;
+  ui.rTipSkill.textContent = `COACH TIP · ${tip.skill.toUpperCase()}`;
+  ui.rPlace.textContent = `That's #${kiosk.state.previewPlace} today. Enter your initials:`;
+  ui.entry.hidden = false;
+  ui.saved.hidden = true;
   renderInitials();
 }
 
@@ -225,13 +255,13 @@ function showSaved() {
   const st = kiosk.state;
   const sv = /** @type {NonNullable<typeof st.saved>} */ (st.saved);
   const s = /** @type {NonNullable<typeof st.summary>} */ (st.summary);
-  $('#entry').hidden = true;
-  $('#saved').hidden = false;
-  $('#sPlace').textContent = `#${sv.todayPlace} TODAY`;
-  $('#sAll').textContent = `#${sv.allTimePlace} all-time · ${sv.todayCount} ${sv.todayCount === 1 ? 'player' : 'players'} today`;
+  ui.entry.hidden = true;
+  ui.saved.hidden = false;
+  ui.sPlace.textContent = `#${sv.todayPlace} TODAY`;
+  ui.sAll.textContent = `#${sv.allTimePlace} all-time · ${sv.todayCount} ${sv.todayCount === 1 ? 'player' : 'players'} today`;
   const url = cardUrl(params.get('share') || location.href, encodeCard(s, sv.entry.initials, sv.entry.day));
-  $('#qr').dataset.url = url;
-  drawQr(/** @type {HTMLCanvasElement} */ ($('#qr')), url);
+  ui.qr.dataset.url = url;
+  drawQr(/** @type {HTMLCanvasElement} */ (ui.qr), url);
   broadcast();
 }
 
@@ -241,10 +271,10 @@ document.querySelectorAll('#initials .slot').forEach((el, i) => {
   el.querySelector('.dn').addEventListener('click', () => actions.push(`slot:${i}`, 'down'));
   el.querySelector('.ch').addEventListener('click', () => actions.push(`slot:${i}`));
 });
-$('#ok').addEventListener('click', () => actions.push('confirm'));
-$('#next').addEventListener('click', () => actions.push('next'));
-$('#skip').addEventListener('click', () => actions.push('next'));
-$('#results').addEventListener('pointerdown', () => { active = true; audio.unlock(); });
+ui.ok.addEventListener('click', () => actions.push('confirm'));
+ui.next.addEventListener('click', () => actions.push('next'));
+ui.skip.addEventListener('click', () => actions.push('next'));
+ui.results.addEventListener('pointerdown', () => { active = true; audio.unlock(); });
 
 // ---------- main loop ----------
 let time = 0;
@@ -256,7 +286,10 @@ let lastInitials = '';
 let countUp = { t: 1, to: 0 };
 const fpsWin = [];
 
-/** @param {number} dt @param {boolean} [draw] skip drawing (fast-forward in capture mode) */
+/**
+ * @param {number} dt
+ * @param {boolean} [draw] skip drawing (fast-forward in capture mode)
+ */
 function frame(dt, draw = true) {
   time += dt;
   pollGamepad(dt);
@@ -268,7 +301,7 @@ function frame(dt, draw = true) {
   if (!frozen) pendingFire = false;
   let input = { x: pointer.x, y: pointer.y, fire, active, actions };
   if (BOT && st0.screen === 'game' && st0.game && !frozen) {
-    botAct = botAct || createBot(BOT, 77);
+    botAct = botAct || createBot(/** @type {import('./bot.js').ProfileName} */ (BOT), 77);
     const b = botAct(st0.game, dt);
     Object.assign(pointer, { x: b.x, y: b.y });
     input = { ...input, x: b.x, y: b.y, fire: b.fire, active: true };
@@ -293,10 +326,10 @@ function frame(dt, draw = true) {
     if (countUp.t < 1) {
       countUp.t = Math.min(1, countUp.t + dt / 1.4);
       const e = 1 - (1 - countUp.t) ** 3;
-      $('#rScore').textContent = fmt(countUp.to * e);
+      ui.rScore.textContent = fmt(countUp.to * e);
       if (countUp.t >= 1) audio.play({ type: 'gold' });
     }
-    $('#autoReset').textContent = `Next player in ${Math.max(0, Math.ceil(KIOSK.resultsIdle - st.idle))}s`;
+    ui.autoReset.textContent = `Next player in ${Math.max(0, Math.ceil(KIOSK.resultsIdle - st.idle))}s`;
   }
   lastSaved = st.saved;
 
@@ -311,11 +344,11 @@ function frame(dt, draw = true) {
   if (draw) render(ctx, { screen: st.screen, game: g, fx, time, pointer: st.screen === 'attract' && g ? g.pointer : pointer, shownScore, crosshair: st.screen === 'game' || st.screen === 'attract' });
   if (DEBUG) {
     fpsWin.push(dt); if (fpsWin.length > 60) fpsWin.shift();
-    $('#debug').textContent = `${Math.round(fpsWin.length / fpsWin.reduce((a, b) => a + b, 0))} fps · particles ${fx.particles.length} · sessions ${kiosk.sessions}`;
+    ui.debug.textContent = `${Math.round(fpsWin.length / fpsWin.reduce((a, b) => a + b, 0))} fps · particles ${fx.particles.length} · sessions ${kiosk.sessions}`;
   }
 }
 
-if (DEBUG) $('#debug').hidden = false;
+if (DEBUG) ui.debug.hidden = false;
 showScreen('title');
 lastScreen = 'title';
 window.addEventListener('storage', (e) => { if (e.key === 'stratoflick.v1.board') renderBoards(); });

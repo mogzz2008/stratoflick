@@ -27,7 +27,13 @@ const CLOUDS = (() => {
   return layers;
 })();
 
-/** @param {CanvasRenderingContext2D} c */
+/**
+ * @param {CanvasRenderingContext2D} c
+ * @param {typeof PALETTES[number]} pal
+ * @param {number} time
+ * @param {number} lightning
+ * @param {number} [energy]
+ */
 function sky(c, pal, time, lightning, energy = 0) {
   const g = c.createLinearGradient(0, 0, 0, H);
   g.addColorStop(0, pal.top); g.addColorStop(0.55, pal.mid); g.addColorStop(1, pal.bot);
@@ -81,7 +87,12 @@ function lifeRing(c, x, y, r, frac, color) {
   c.stroke();
 }
 
-/** @param {CanvasRenderingContext2D} c @param {import('./sim.js').Target} o */
+/**
+ * @param {CanvasRenderingContext2D} c
+ * @param {import('./sim.js').Target} o
+ * @param {number} t
+ * @param {Map<number, {x:number, y:number}[]>} trails
+ */
 function drawTarget(c, o, t, trails) {
   const age = t - o.born;
   const spawnK = Math.min(1, age / 0.12);
@@ -184,7 +195,12 @@ function text(c, s, x, y, size, color, align = 'center', weight = 800) {
   c.fillText(s, x, y);
 }
 
-/** @param {CanvasRenderingContext2D} c @param {import('./sim.js').Game} g */
+/**
+ * @param {CanvasRenderingContext2D} c
+ * @param {import('./sim.js').Game} g
+ * @param {number} shownScore
+ * @param {import('./fx.js').Fx} fx
+ */
 function hud(c, g, shownScore, fx) {
   c.fillStyle = 'rgba(4,10,30,0.45)';
   c.fillRect(0, 0, W, 84);
@@ -251,8 +267,7 @@ export function render(c, v) {
     }
     if (fx.banner) {
       const b = fx.banner;
-      const a = b.t < 0.2 ? b.t / 0.2 : b.t > 1.8 ? Math.max(0, (2.2 - b.t) / 0.4) : 1;
-      c.globalAlpha = a;
+      c.globalAlpha = b.t < 0.2 ? b.t / 0.2 : b.t > 1.8 ? Math.max(0, (2.2 - b.t) / 0.4) : 1;
       c.fillStyle = 'rgba(4,10,30,0.55)';
       c.fillRect(0, H / 2 - 80, W, b.hint ? 160 : 120);
       text(c, b.text, W / 2 + (1 - Math.min(1, b.t / 0.2)) * -120, H / 2 - 22, 84, '#ffffff');

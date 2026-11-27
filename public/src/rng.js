@@ -15,7 +15,11 @@ export function mulberry32(seed) {
   };
 }
 
-/** @param {() => number} rnd @param {number} lo @param {number} hi */
+/**
+ * @param {() => number} rnd
+ * @param {number} lo
+ * @param {number} hi
+ */
 export const range = (rnd, lo, hi) => lo + (hi - lo) * rnd();
 
 /** Standard normal sample (Box-Muller). @param {() => number} rnd */

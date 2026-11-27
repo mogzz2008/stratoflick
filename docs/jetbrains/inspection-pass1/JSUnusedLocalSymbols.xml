@@ -1,0 +1,73 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>942</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSUnusedLocalSymbols" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused local symbol</problem_class>
+  <description>Unused parameter j</description>
+  <highlighted_element>j</highlighted_element>
+  <language>JavaScript</language>
+  <offset>25</offset>
+  <length>1</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>1613</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSUnusedLocalSymbols" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused local symbol</problem_class>
+  <description>Unused parameter buffer</description>
+  <highlighted_element>buffer</highlighted_element>
+  <language>JavaScript</language>
+  <offset>29</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>1670</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSUnusedLocalSymbols" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused local symbol</problem_class>
+  <description>Unused parameter buffer</description>
+  <highlighted_element>buffer</highlighted_element>
+  <language>JavaScript</language>
+  <offset>29</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>1725</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSUnusedLocalSymbols" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused local symbol</problem_class>
+  <description>Unused constant _data</description>
+  <highlighted_element>_data</highlighted_element>
+  <language>JavaScript</language>
+  <offset>8</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>1734</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSUnusedLocalSymbols" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused local symbol</problem_class>
+  <description>Unused parameter buffer</description>
+  <highlighted_element>buffer</highlighted_element>
+  <language>JavaScript</language>
+  <offset>29</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>1754</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSUnusedLocalSymbols" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused local symbol</problem_class>
+  <description>Unused constant _data</description>
+  <highlighted_element>_data</highlighted_element>
+  <language>JavaScript</language>
+  <offset>8</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>1773</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSUnusedLocalSymbols" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused local symbol</problem_class>
+  <description>Unused parameter buffer</description>
+  <highlighted_element>buffer</highlighted_element>
+  <language>JavaScript</language>
+  <offset>29</offset>
+  <length>6</length>
+</problem>
+</problems>

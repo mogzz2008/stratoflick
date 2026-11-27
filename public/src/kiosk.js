@@ -1,10 +1,11 @@
 // Booth state machine (title -> game -> results -> next player, plus the idle attract loop).
-// DOM-free so the reset and idle behaviour is unit-tested exactly as it runs at the booth.
+// DOM-free so the reset and idle behavior is unit-tested exactly as it runs at the booth.
 import { KIOSK } from './config.js';
 import { createGame, step, summarize } from './sim.js';
 import { createBot } from './bot.js';
 
 export const LETTERS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
+/** @type {import('./bot.js').ProfileName[]} */
 const ATTRACT_PROFILES = ['pro', 'regular', 'pro', 'casual'];
 
 /**
@@ -25,7 +26,7 @@ export function createKiosk(deps) {
     /** @type {import('./sim.js').Game | null} */ game: null,
     idle: 0,
     initials: { chars: ['A', 'A', 'A'], cursor: 0 },
-    /** @type {ReturnType<typeof summarize> | null} */ summary: null,
+    /** @type {import('./sim.js').Summary | null} */ summary: null,
     /** @type {ReturnType<ReturnType<typeof import('./leaderboard.js').createLeaderboard>['add']> | null} */ saved: null,
     previewPlace: 0,
     /** @type {import('./sim.js').Game | null} */ attractGame: null,

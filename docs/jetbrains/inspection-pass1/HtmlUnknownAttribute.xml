@@ -1,0 +1,23 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>537</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="HtmlUnknownAttribute" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Unknown attribute</problem_class>
+  <description>Attribute cx is not allowed here</description>
+  <highlighted_element>cx</highlighted_element>
+  <language>XML</language>
+  <offset>60</offset>
+  <length>2</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>537</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="HtmlUnknownAttribute" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Unknown attribute</problem_class>
+  <description>Attribute cy is not allowed here</description>
+  <highlighted_element>cy</highlighted_element>
+  <language>XML</language>
+  <offset>67</offset>
+  <length>2</length>
+</problem>
+</problems>

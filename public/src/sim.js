@@ -12,7 +12,7 @@ import { mulberry32, range } from './rng.js';
 
 /** Linear interpolation. */
 export const lerp = (a, b, t) => a + (b - a) * t;
-/** Interpolate an [start, end] tuning pair at progress t (0..1), eased so pressure ramps late. */
+/** Interpolate a [start, end] tuning pair at progress t (0..1), eased so pressure ramps late. */
 export const tune = (pair, t) => lerp(pair[0], pair[1], t * t * (3 - 2 * t));
 
 /** Circle hit test. */
@@ -31,13 +31,28 @@ export function orbPoints(age, life, distFrac) {
   return Math.round(SCORE.hit + speed + bull);
 }
 
-/** @param {{seed?:number}} [opts] */
+/**
+ * @typedef {{shots:number, hits:number, misses:number, bullseyes:number, expired:number,
+ *   decoysSpawned:number, decoyHits:number, goldSpawned:number, goldHits:number,
+ *   reactions:number[], flickSpeeds:number[], trackOn:number, trackTotal:number, pops:number, stageScores:number[]}} RunStats
+ * @typedef {{seed:number, rnd:() => number, phase:'countdown'|'play'|'over', t:number, countdown:number, stageIdx:number,
+ *   stageT:number, score:number, combo:number, bestCombo:number, offTarget:number, spawnIn:number, nextId:number,
+ *   targets:Target[], pointer:{x:number, y:number}, stats:RunStats}} Game
+ * @typedef {{flick:number, tracking:number, reaction:number, discipline:number}} Skills
+ * @typedef {{score:number, rank:string, accuracy:number, reactionMs:number, trackingPct:number, disciplinePct:number,
+ *   bestCombo:number, hits:number, bullseyes:number, goldHits:number, stageScores:number[], skills:Skills}} Summary
+ */
+
+/**
+ * @param {{seed?:number}} [opts]
+ * @returns {Game}
+ */
 export function createGame(opts = {}) {
   const seed = opts.seed ?? (Date.now() & 0x7fffffff);
   return {
     seed,
     rnd: mulberry32(seed),
-    phase: 'countdown', // countdown -> play -> over
+    phase: /** @type {'countdown'|'play'|'over'} */ ('countdown'), // countdown -> play -> over
     t: 0, // seconds since createGame
     countdown: COUNTDOWN,
     stageIdx: 0,
@@ -56,15 +71,13 @@ export function createGame(opts = {}) {
       decoysSpawned: 0, decoyHits: 0, goldSpawned: 0, goldHits: 0,
       /** seconds from spawn to hit, orbs only */
       reactions: /** @type {number[]} */ ([]),
-      /** pixels travelled by the crosshair per flick, divided by time */
+      /** pixels traveled by the crosshair per flick, divided by time */
       flickSpeeds: /** @type {number[]} */ ([]),
       trackOn: 0, trackTotal: 0, pops: 0,
       stageScores: [0, 0, 0],
     },
   };
 }
-
-/** @typedef {ReturnType<typeof createGame>} Game */
 
 export const stage = (g) => STAGES[g.stageIdx];
 export const stageProgress = (g) => Math.min(1, g.stageT / STAGES[g.stageIdx].dur);
@@ -308,6 +321,7 @@ export function rankFor(score) {
 /**
  * Final skill profile, each axis 0-100, plus headline stats for the results screen and share card.
  * @param {Game} g
+ * @returns {Summary}
  */
 export function summarize(g) {
   const s = g.stats;
@@ -341,14 +355,14 @@ export function summarize(g) {
 
 const TIPS = {
   flick: 'Flick: snap to the orb in one motion, then stop dead. Overshooting costs more time than a slower first move.',
-  reaction: 'Reaction: keep your crosshair near the centre of the arena so every orb is a short flick away.',
+  reaction: 'Reaction: keep your crosshair near the center of the arena so every orb is a short flick away.',
   tracking: 'Tracking: move with the wisp, not after it. Relax your grip and lead slightly in its direction of travel.',
   discipline: 'Discipline: read the colour before you click. One red storm cell costs as much as two clean hits.',
 };
 
 /**
  * One coaching tip aimed at the weakest skill axis, so every run teaches something.
- * @param {ReturnType<typeof summarize>} s
+ * @param {Summary} s
  * @returns {{skill: 'flick'|'reaction'|'tracking'|'discipline', tip: string}}
  */
 export function coachTip(s) {

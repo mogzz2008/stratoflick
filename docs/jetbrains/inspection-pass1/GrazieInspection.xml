@@ -1,0 +1,13 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/public/src/sim.js</file>
+  <line>15</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/sim.js" />
+  <problem_class id="GrazieInspection" severity="TYPO" attribute_key="TYPO">Grammar</problem_class>
+  <description>Use 'a' instead of 'an' if the following word doesn't start with a vowel sound, e.g. 'a sentence', 'a university'.</description>
+  <highlighted_element>an</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>16</offset>
+  <length>2</length>
+</problem>
+</problems>

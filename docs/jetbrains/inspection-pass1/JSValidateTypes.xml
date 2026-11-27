@@ -1,0 +1,24 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/public/src/bot.js</file>
+  <line>17</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/bot.js" />
+  <problem_class id="JSValidateTypes" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Type mismatch</problem_class>
+  <description>&lt;html&gt;Initializer type &lt;code&gt;&lt;span style=&quot;color:#000080;&quot;&gt;string&lt;/span&gt;&lt;/code&gt; is not assignable to variable type &lt;code&gt;&lt;span style=&quot;color:#000080;&quot;&gt;keyof&amp;#32;&lt;/span&gt;&lt;span style=&quot;&quot;&gt;PROFILES&amp;#32;|&amp;#32;PROFILES.novice&lt;/span&gt;&lt;/code&gt;&lt;br/&gt;&amp;nbsp;&amp;nbsp;Type &lt;code&gt;&lt;span style=&quot;color:#000080;&quot;&gt;string&lt;/span&gt;&lt;/code&gt; is not assignable to type &lt;code&gt;&lt;span style=&quot;&quot;&gt;PROFILES.novice&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>'regular'</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>36</offset>
+  <length>9</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/public/src/leaderboard.js</file>
+  <line>50</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/leaderboard.js" />
+  <problem_class id="JSValidateTypes" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Type mismatch</problem_class>
+  <description>&lt;html&gt;Initializer type &lt;pre&gt;&lt;code&gt;&lt;span style=&quot;&quot;&gt;{&lt;br&gt;&lt;/span&gt;&lt;span style=&quot;&quot;&gt;&amp;#32;&amp;#32;&amp;#32;&amp;#32;initials:&amp;#32;&lt;/span&gt;&lt;span style=&quot;color:#000080;&quot;&gt;string&lt;/span&gt;&lt;span style=&quot;&quot;&gt;,&lt;br&gt;&lt;/span&gt;&lt;span style=&quot;&quot;&gt;&amp;#32;&amp;#32;&amp;#32;&amp;#32;score:&amp;#32;&lt;/span&gt;&lt;span style=&quot;color:#000080;&quot;&gt;number&lt;/span&gt;&lt;span style=&quot;&quot;&gt;,&lt;br&gt;&lt;/span&gt;&lt;span style=&quot;&quot;&gt;&amp;#32;&amp;#32;&amp;#32;&amp;#32;rank:&amp;#32;&lt;/span&gt;&lt;span style=&quot;color:#000080;&quot;&gt;string&lt;/span&gt;&lt;span style=&quot;&quot;&gt;,&lt;br&gt;&lt;/span&gt;&lt;span style=&quot;&quot;&gt;&amp;#32;&amp;#32;&amp;#32;&amp;#32;accuracy:&amp;#32;&lt;/span&gt;&lt;span style=&quot;color:#000080;&quot;&gt;number&lt;/span&gt;&lt;span style=&quot;&quot;&gt;,&lt;br&gt;&lt;/span&gt;&lt;span style=&quot;&quot;&gt;&amp;#32;&amp;#32;&amp;#32;&amp;#32;reactionMs:&amp;#32;&lt;/span&gt;&lt;span style=&quot;color:#000080;&quot;&gt;number&lt;/span&gt;&lt;span style=&quot;&quot;&gt;,&lt;br&gt;&lt;/span&gt;&lt;span style=&quot;&quot;&gt;&amp;#32;&amp;#32;&amp;#32;&amp;#32;day:&amp;#32;&lt;/span&gt;&lt;span style=&quot;color:#000080;&quot;&gt;string&lt;/span&gt;&lt;span style=&quot;&quot;&gt;,&lt;br&gt;&lt;/span&gt;&lt;span style=&quot;&quot;&gt;&amp;#32;&amp;#32;&amp;#32;&amp;#32;ts:&amp;#32;&lt;/span&gt;&lt;span style=&quot;color:#000080;&quot;&gt;number&lt;br&gt;&lt;/span&gt;&lt;span style=&quot;&quot;&gt;}&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt; is not assignable to variable type &lt;code&gt;&lt;span style=&quot;&quot;&gt;Entry&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>{ initials: sanitizeInitials(e.initials), score: Math.max(0, Math.round(e.score)), rank: e.rank, acc...</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>20</offset>
+  <length>178</length>
+</problem>
+</problems>

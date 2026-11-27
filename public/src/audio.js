@@ -1,4 +1,4 @@
-// Procedural Web Audio: every sound effect and the music loop are synthesised at runtime (no audio files, no licensing).
+// Procedural Web Audio: every sound effect and the music loop are synthesized at runtime (no audio files, no licensing).
 
 const NOTE = (n) => 440 * 2 ** ((n - 69) / 12);
 /** Four-bar progression (MIDI roots) and an arpeggio pattern, both original. */
@@ -24,7 +24,7 @@ export function createAudio() {
 
   function ensure() {
     if (ctx) return ctx;
-    const AC = window.AudioContext || /** @type {any} */ (window).webkitAudioContext;
+    const AC = window.AudioContext || Reflect.get(window, 'webkitAudioContext');
     if (!AC) return null;
     ctx = new AC();
     master = ctx.createGain();
@@ -91,7 +91,7 @@ export function createAudio() {
 
   return {
     /** Call from a user gesture (browsers block audio until then). */
-    unlock() { const c = ensure(); if (c && c.state === 'suspended') c.resume(); },
+    unlock() { const c = ensure(); if (c && c.state === 'suspended') c.resume().catch(() => { /* resumes on the next gesture */ }); },
     get muted() { return muted; },
     toggleMute() {
       muted = !muted;
@@ -108,7 +108,10 @@ export function createAudio() {
         timer = setInterval(scheduleMusic, 30);
       } else if (timer) { clearInterval(timer); timer = null; }
     },
-    /** @param {import('./sim.js').GameEvent} e @param {number} combo */
+    /**
+     * @param {import('./sim.js').GameEvent} e
+     * @param {number} [combo]
+     */
     play(e, combo = 0) {
       if (!ctx) return;
       const lift = Math.min(12, combo) * 0.5;

@@ -15,8 +15,9 @@ export function sanitizeInitials(s) {
   return clean.padEnd(3, '-');
 }
 
+/** @typedef {{initials:string, score:number, rank:string, accuracy:number, reactionMs:number, day:string, ts:number}} Entry */
+
 /**
- * @typedef {{initials:string, score:number, rank:string, accuracy:number, reactionMs:number, day:string, ts:number}} Entry
  * @param {{getItem(k:string):string|null, setItem(k:string,v:string):void, removeItem?(k:string):void}} storage
  * @param {() => Date} [now]
  */

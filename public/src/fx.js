@@ -5,6 +5,17 @@ import { mulberry32 } from './rng.js';
 const MAX_PARTICLES = 600;
 const rnd = mulberry32(7);
 
+/**
+ * @typedef {{x:number, y:number, vx:number, vy:number, life:number, max:number, size:number, color:string}} Particle
+ * @typedef {{x:number, y:number, r:number, max:number, life:number, color:string, w:number}} Ring
+ * @typedef {{x:number, y:number, text:string, life:number, color:string, size:number}} Floater
+ * @typedef {{particles:Particle[], rings:Ring[], floats:Floater[], trails:Map<number, {x:number, y:number}[]>,
+ *   shake:number, hitstop:number, flash:number, flashColor:string, lightning:number,
+ *   banner:{text:string, hint:string, t:number}|null, crossPulse:number, scorePop:number,
+ *   callout:{text:string, color:string, t:number}|null, warn:number, energy:number}} Fx
+ */
+
+/** @returns {Fx} */
 export function createFx() {
   return {
     /** @type {{x:number,y:number,vx:number,vy:number,life:number,max:number,size:number,color:string}[]} */ particles: [],
@@ -19,13 +30,12 @@ export function createFx() {
     /** @type {{text:string, hint:string, t:number} | null} */ banner: null,
     crossPulse: 0,
     /** HUD score bump (0..1) */ scorePop: 0,
-    /** Big centre call-out, e.g. COMBO x3 */ callout: /** @type {{text:string, color:string, t:number} | null} */ (null),
+    /** Big center call-out, e.g. COMBO x3 */ callout: /** @type {{text:string, color:string, t:number} | null} */ (null),
     /** Pulsing timer warning (0..1) */ warn: 0,
     /** Smoothed energy 0..1 that drives ambient speed lines */ energy: 0,
   };
 }
 
-/** @typedef {ReturnType<typeof createFx>} Fx */
 
 /** @param {Fx} fx */
 export function resetFx(fx) {
@@ -48,7 +58,9 @@ const float = (fx, x, y, text, color, size = 28) => { if (fx.floats.length < 60)
 
 /**
  * React to simulation events.
- * @param {Fx} fx @param {import('./sim.js').GameEvent[]} events @param {{stages:{name:string,hint:string}[]}} meta
+ * @param {Fx} fx
+ * @param {import('./sim.js').GameEvent[]} events
+ * @param {{stages:{name:string, hint:string}[]}} meta
  */
 export function applyEvents(fx, events, meta) {
   for (const e of events) {
@@ -107,7 +119,11 @@ export function applyEvents(fx, events, meta) {
   }
 }
 
-/** @param {Fx} fx @param {number} dt @param {import('./sim.js').Game | null} g */
+/**
+ * @param {Fx} fx
+ * @param {number} dt
+ * @param {import('./sim.js').Game | null} g
+ */
 export function updateFx(fx, dt, g) {
   for (let i = fx.particles.length - 1; i >= 0; i--) {
     const p = fx.particles[i];

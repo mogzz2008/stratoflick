@@ -1,0 +1,23 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>1509</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="PointlessArithmeticExpressionJS" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Pointless arithmetic expression</problem_class>
+  <description>(typeNumber - 1) * 4 + 0 can be replaced with (typeNumber - 1) * 4</description>
+  <highlighted_element>(typeNumber - 1) * 4 + 0</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>28</offset>
+  <length>24</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>1536</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="PointlessArithmeticExpressionJS" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Pointless arithmetic expression</problem_class>
+  <description>i * 3 + 0 can be replaced with i * 3</description>
+  <highlighted_element>i * 3 + 0</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>28</offset>
+  <length>9</length>
+</problem>
+</problems>

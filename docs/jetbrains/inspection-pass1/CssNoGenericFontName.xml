@@ -1,0 +1,13 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/public/style.css</file>
+  <line>3</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/style.css" />
+  <problem_class id="CssNoGenericFontName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing generic font family name</problem_class>
+  <description>Font property font-family does not have generic default</description>
+  <highlighted_element>font-family: var(--font)</highlighted_element>
+  <language>CSS</language>
+  <offset>77</offset>
+  <length>24</length>
+</problem>
+</problems>

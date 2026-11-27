@@ -1,6 +1,6 @@
 :root { --ice: #7fe3ff; --ink: #04102a; --gold: #ffe27a; --red: #ff4d6d; --font: "Segoe UI", "Inter", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; }
 * { box-sizing: border-box; }
-html, body { margin: 0; height: 100%; background: #020611; overflow: hidden; font-family: var(--font); color: #eef8ff; user-select: none; -webkit-user-select: none; touch-action: none; }
+html, body { margin: 0; height: 100%; background: #020611; overflow: hidden; font-family: var(--font), sans-serif; color: #eef8ff; user-select: none; -webkit-user-select: none; touch-action: none; }
 #stage { position: absolute; left: 50%; top: 50%; width: 1280px; height: 720px; transform-origin: center; transform: translate(-50%, -50%); overflow: hidden; }
 #game { position: absolute; inset: 0; width: 1280px; height: 720px; display: block; }
 #stage[data-screen="game"], #stage[data-screen="game"] #game { cursor: none; }

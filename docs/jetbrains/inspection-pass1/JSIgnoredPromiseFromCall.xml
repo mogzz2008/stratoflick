@@ -1,0 +1,24 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/public/src/audio.js</file>
+  <line>94</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/audio.js" />
+  <problem_class id="JSIgnoredPromiseFromCall" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Result of method call returning a promise is ignored</problem_class>
+  <description>Promise returned from resume is ignored</description>
+  <highlighted_element>resume</highlighted_element>
+  <language>JavaScript</language>
+  <offset>71</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/public/src/main.js</file>
+  <line>123</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/main.js" />
+  <problem_class id="JSIgnoredPromiseFromCall" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Result of method call returning a promise is ignored</problem_class>
+  <description>Promise returned from exitFullscreen is ignored</description>
+  <highlighted_element>exitFullscreen</highlighted_element>
+  <language>JavaScript</language>
+  <offset>71</offset>
+  <length>14</length>
+</problem>
+</problems>

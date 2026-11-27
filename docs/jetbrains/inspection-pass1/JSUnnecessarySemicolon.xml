@@ -1,0 +1,13 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>1055</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSUnnecessarySemicolon" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Unnecessary semicolon</problem_class>
+  <description>Unnecessary semicolon</description>
+  <highlighted_element>;</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>5</offset>
+  <length>1</length>
+</problem>
+</problems>

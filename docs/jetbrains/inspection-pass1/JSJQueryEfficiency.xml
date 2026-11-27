@@ -1,0 +1,94 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/public/src/board.js</file>
+  <line>22</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/board.js" />
+  <problem_class id="JSJQueryEfficiency" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">JQuery selector can be optimized</problem_class>
+  <description>Duplicated jQuery selector</description>
+  <highlighted_element>$('#today')</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>2</offset>
+  <length>11</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/public/src/main.js</file>
+  <line>117</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/main.js" />
+  <problem_class id="JSJQueryEfficiency" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">JQuery selector can be optimized</problem_class>
+  <description>Duplicated jQuery selector</description>
+  <highlighted_element>$('#staff')</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>0</offset>
+  <length>11</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/src/main.js</file>
+  <line>118</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/main.js" />
+  <problem_class id="JSJQueryEfficiency" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">JQuery selector can be optimized</problem_class>
+  <description>Duplicated jQuery selector</description>
+  <highlighted_element>$('#staff')</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>0</offset>
+  <length>11</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/src/main.js</file>
+  <line>124</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/main.js" />
+  <problem_class id="JSJQueryEfficiency" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">JQuery selector can be optimized</problem_class>
+  <description>Duplicated jQuery selector</description>
+  <highlighted_element>$('#mute')</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>22</offset>
+  <length>10</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/src/main.js</file>
+  <line>124</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/main.js" />
+  <problem_class id="JSJQueryEfficiency" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">JQuery selector can be optimized</problem_class>
+  <description>Duplicated jQuery selector</description>
+  <highlighted_element>$('#mute')</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>77</offset>
+  <length>10</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/src/main.js</file>
+  <line>125</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/main.js" />
+  <problem_class id="JSJQueryEfficiency" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">JQuery selector can be optimized</problem_class>
+  <description>Duplicated jQuery selector</description>
+  <highlighted_element>$('#mute')</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>0</offset>
+  <length>10</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/src/main.js</file>
+  <line>126</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/main.js" />
+  <problem_class id="JSJQueryEfficiency" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">JQuery selector can be optimized</problem_class>
+  <description>Duplicated jQuery selector</description>
+  <highlighted_element>$('#mute')</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>0</offset>
+  <length>10</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/src/main.js</file>
+  <line>233</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/main.js" />
+  <problem_class id="JSJQueryEfficiency" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">JQuery selector can be optimized</problem_class>
+  <description>Duplicated jQuery selector</description>
+  <highlighted_element>$('#qr')</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>2</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/src/main.js</file>
+  <line>234</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/main.js" />
+  <problem_class id="JSJQueryEfficiency" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">JQuery selector can be optimized</problem_class>
+  <description>Duplicated jQuery selector</description>
+  <highlighted_element>$('#qr')</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>43</offset>
+  <length>8</length>
+</problem>
+</problems>

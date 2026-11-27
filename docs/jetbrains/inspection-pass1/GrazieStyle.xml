@@ -1,0 +1,57 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/public/src/audio.js</file>
+  <line>1</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/audio.js" />
+  <problem_class id="GrazieStyle" severity="STYLE_SUGGESTION" attribute_key="TEXT_STYLE_SUGGESTION">Style</problem_class>
+  <description>American English uses '-iz-' in suffixes</description>
+  <highlighted_element>synthesised</highlighted_element>
+  <language>JavaScript</language>
+  <offset>67</offset>
+  <length>11</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/public/src/config.js</file>
+  <line>36</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/config.js" />
+  <problem_class id="GrazieStyle" severity="STYLE_SUGGESTION" attribute_key="TEXT_STYLE_SUGGESTION">Style</problem_class>
+  <description>American English uses '-er' instead of '-re'</description>
+  <highlighted_element>centre</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>73</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/public/src/kiosk.js</file>
+  <line>2</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/kiosk.js" />
+  <problem_class id="GrazieStyle" severity="STYLE_SUGGESTION" attribute_key="TEXT_STYLE_SUGGESTION">Style</problem_class>
+  <description>British roots ending with '-our' usually have '-or' in American English</description>
+  <highlighted_element>behaviour</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>34</offset>
+  <length>9</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/public/src/fx.js</file>
+  <line>22</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/fx.js" />
+  <problem_class id="GrazieStyle" severity="STYLE_SUGGESTION" attribute_key="TEXT_STYLE_SUGGESTION">Style</problem_class>
+  <description>American English uses '-er' instead of '-re'</description>
+  <highlighted_element>centre</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>12</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/public/src/sim.js</file>
+  <line>59</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/sim.js" />
+  <problem_class id="GrazieStyle" severity="STYLE_SUGGESTION" attribute_key="TEXT_STYLE_SUGGESTION">Style</problem_class>
+  <description>American English does not double '-l-' in suffixes</description>
+  <highlighted_element>travelled</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>17</offset>
+  <length>9</length>
+</problem>
+</problems>
