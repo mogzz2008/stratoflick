@@ -1,0 +1,184 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/public/src/main.js</file>
+  <line>236</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/main.js" />
+  <problem_class id="JSUnresolvedReference" severity="WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable score</description>
+  <highlighted_element>score</highlighted_element>
+  <language>JavaScript</language>
+  <offset>26</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/src/main.js</file>
+  <line>238</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/main.js" />
+  <problem_class id="JSUnresolvedReference" severity="WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable rank</description>
+  <highlighted_element>rank</highlighted_element>
+  <language>JavaScript</language>
+  <offset>27</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/src/main.js</file>
+  <line>240</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/main.js" />
+  <problem_class id="JSUnresolvedReference" severity="WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable accuracy</description>
+  <highlighted_element>accuracy</highlighted_element>
+  <language>JavaScript</language>
+  <offset>22</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/src/main.js</file>
+  <line>240</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/main.js" />
+  <problem_class id="JSUnresolvedReference" severity="WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable reactionMs</description>
+  <highlighted_element>reactionMs</highlighted_element>
+  <language>JavaScript</language>
+  <offset>55</offset>
+  <length>10</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/src/main.js</file>
+  <line>240</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/main.js" />
+  <problem_class id="JSUnresolvedReference" severity="WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable trackingPct</description>
+  <highlighted_element>trackingPct</highlighted_element>
+  <language>JavaScript</language>
+  <offset>115</offset>
+  <length>11</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/src/main.js</file>
+  <line>241</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/main.js" />
+  <problem_class id="JSUnresolvedReference" severity="WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable disciplinePct</description>
+  <highlighted_element>disciplinePct</highlighted_element>
+  <language>JavaScript</language>
+  <offset>24</offset>
+  <length>13</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/src/main.js</file>
+  <line>241</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/main.js" />
+  <problem_class id="JSUnresolvedReference" severity="WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable bestCombo</description>
+  <highlighted_element>bestCombo</highlighted_element>
+  <language>JavaScript</language>
+  <offset>68</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/src/main.js</file>
+  <line>241</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/main.js" />
+  <problem_class id="JSUnresolvedReference" severity="WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable bullseyes</description>
+  <highlighted_element>bullseyes</highlighted_element>
+  <language>JavaScript</language>
+  <offset>104</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/src/main.js</file>
+  <line>243</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/main.js" />
+  <problem_class id="JSUnresolvedReference" severity="WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable stageScores</description>
+  <highlighted_element>stageScores</highlighted_element>
+  <language>JavaScript</language>
+  <offset>76</offset>
+  <length>11</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/src/main.js</file>
+  <line>244</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/main.js" />
+  <problem_class id="JSUnresolvedReference" severity="WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable skills</description>
+  <highlighted_element>skills</highlighted_element>
+  <language>JavaScript</language>
+  <offset>59</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/src/main.js</file>
+  <line>260</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/main.js" />
+  <problem_class id="JSUnresolvedReference" severity="WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable todayPlace</description>
+  <highlighted_element>todayPlace</highlighted_element>
+  <language>JavaScript</language>
+  <offset>33</offset>
+  <length>10</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/src/main.js</file>
+  <line>261</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/main.js" />
+  <problem_class id="JSUnresolvedReference" severity="WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable allTimePlace</description>
+  <highlighted_element>allTimePlace</highlighted_element>
+  <language>JavaScript</language>
+  <offset>31</offset>
+  <length>12</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/src/main.js</file>
+  <line>261</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/main.js" />
+  <problem_class id="JSUnresolvedReference" severity="WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable todayCount</description>
+  <highlighted_element>todayCount</highlighted_element>
+  <language>JavaScript</language>
+  <offset>61</offset>
+  <length>10</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/src/main.js</file>
+  <line>261</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/main.js" />
+  <problem_class id="JSUnresolvedReference" severity="WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable todayCount</description>
+  <highlighted_element>todayCount</highlighted_element>
+  <language>JavaScript</language>
+  <offset>78</offset>
+  <length>10</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/src/main.js</file>
+  <line>262</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/main.js" />
+  <problem_class id="JSUnresolvedReference" severity="WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable entry</description>
+  <highlighted_element>entry</highlighted_element>
+  <language>JavaScript</language>
+  <offset>77</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/src/main.js</file>
+  <line>262</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/main.js" />
+  <problem_class id="JSUnresolvedReference" severity="WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable entry</description>
+  <highlighted_element>entry</highlighted_element>
+  <language>JavaScript</language>
+  <offset>96</offset>
+  <length>5</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>501</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSUnresolvedReference" severity="WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable cellSize</description>
+  <highlighted_element>cellSize</highlighted_element>
+  <language>JavaScript</language>
+  <offset>22</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>527</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSUnresolvedReference" severity="WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable scalable</description>
+  <highlighted_element>scalable</highlighted_element>
+  <language>JavaScript</language>
+  <offset>19</offset>
+  <length>8</length>
+</problem>
+</problems>

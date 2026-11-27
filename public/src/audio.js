@@ -6,9 +6,14 @@ const CHORDS = [[57, 60, 64], [53, 57, 60], [55, 59, 62], [52, 55, 59]];
 const ARP = [0, 1, 2, 1, 0, 2, 1, 2];
 const STAGE_BPM = [104, 118, 132];
 
-export function createAudio() {
-  /** @type {AudioContext | null} */
-  let ctx = null;
+/**
+ * @param {{context?: BaseAudioContext}} [opts] pass an OfflineAudioContext to render the exact game audio to a file
+ */
+export function createAudio(opts = {}) {
+  /** @type {BaseAudioContext | null} */
+  let ctx = opts.context || null;
+  /** Extra scheduling offset in seconds (offline rendering places events on a timeline). */
+  let shift = 0;
   /** @type {GainNode | null} */
   let master = null;
   /** @type {GainNode | null} */
@@ -23,10 +28,16 @@ export function createAudio() {
   let timer = null;
 
   function ensure() {
-    if (ctx) return ctx;
+    if (ctx && master) return ctx;
+    if (ctx) return wire(ctx);
     const AC = window.AudioContext || Reflect.get(window, 'webkitAudioContext');
     if (!AC) return null;
-    ctx = new AC();
+    return wire(new AC());
+  }
+
+  /** @param {BaseAudioContext} c */
+  function wire(c) {
+    ctx = c;
     master = ctx.createGain();
     master.gain.value = muted ? 0 : 0.55;
     const comp = ctx.createDynamicsCompressor();
@@ -40,7 +51,7 @@ export function createAudio() {
   /** One enveloped oscillator voice. */
   function tone({ f = 440, f2 = f, type = 'sine', dur = 0.12, vol = 0.3, at = 0, bus = master }) {
     if (!ctx || !bus) return;
-    const t = ctx.currentTime + at;
+    const t = ctx.currentTime + shift + at;
     const o = ctx.createOscillator();
     const g = ctx.createGain();
     o.type = /** @type {OscillatorType} */ (type);
@@ -56,7 +67,7 @@ export function createAudio() {
 
   function noise({ dur = 0.2, vol = 0.25, freq = 1200, q = 1, at = 0 }) {
     if (!ctx || !master) return;
-    const t = ctx.currentTime + at;
+    const t = ctx.currentTime + shift + at;
     const len = Math.ceil(ctx.sampleRate * dur);
     const buf = ctx.createBuffer(1, len, ctx.sampleRate);
     const d = buf.getChannelData(0);
@@ -71,11 +82,11 @@ export function createAudio() {
     src.start(t);
   }
 
-  function scheduleMusic() {
+  function scheduleMusic(horizon = ctx ? ctx.currentTime + 0.15 : 0) {
     if (!ctx || !musicOn) return;
     const bpm = STAGE_BPM[Math.min(2, intensity)];
     const eighth = 60 / bpm / 2;
-    while (nextBeat < ctx.currentTime + 0.15) {
+    while (nextBeat < horizon) {
       const at = nextBeat - ctx.currentTime;
       const chord = CHORDS[Math.floor(beat / 8) % CHORDS.length];
       const n = chord[ARP[beat % 8]] + 12;
@@ -91,7 +102,23 @@ export function createAudio() {
 
   return {
     /** Call from a user gesture (browsers block audio until then). */
-    unlock() { const c = ensure(); if (c && c.state === 'suspended') c.resume().catch(() => { /* resumes on the next gesture */ }); },
+    unlock() { const c = ensure(); if (c instanceof AudioContext && c.state === 'suspended') c.resume().catch(() => { /* resumes on the next gesture */ }); },
+    /** Offline rendering: prepare the graph. */
+    prepare() { ensure(); },
+    /**
+     * Offline rendering: lay the music down up to `until` seconds at the given intensity.
+     * @param {number} from
+     * @param {number} until
+     * @param {number} level
+     */
+    musicSpan(from, until, level) {
+      ensure();
+      intensity = level;
+      musicOn = true;
+      if (nextBeat < from) { nextBeat = from; }
+      scheduleMusic(until);
+      musicOn = false;
+    },
     get muted() { return muted; },
     toggleMute() {
       muted = !muted;
@@ -111,9 +138,11 @@ export function createAudio() {
     /**
      * @param {import('./sim.js').GameEvent} e
      * @param {number} [combo]
+     * @param {number} [at] offline rendering: absolute time on the timeline
      */
-    play(e, combo = 0) {
+    play(e, combo = 0, at = 0) {
       if (!ctx) return;
+      shift = at;
       const lift = Math.min(12, combo) * 0.5;
       switch (e.type) {
         case 'hit':
@@ -135,6 +164,7 @@ export function createAudio() {
         case 'ui': tone({ f: NOTE(84), type: 'sine', dur: 0.05, vol: 0.12 }); break;
         default: break;
       }
+      shift = 0;
     },
   };
 }

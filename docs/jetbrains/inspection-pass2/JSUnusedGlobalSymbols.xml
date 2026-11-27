@@ -1,0 +1,352 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/public/src/rng.js</file>
+  <line>7</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/rng.js" />
+  <problem_class id="JSUnusedGlobalSymbols" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unused global symbol</problem_class>
+  <description>Unused function mulberry32</description>
+  <highlighted_element>mulberry32</highlighted_element>
+  <language>JavaScript</language>
+  <offset>16</offset>
+  <length>10</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/src/rng.js</file>
+  <line>26</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/rng.js" />
+  <problem_class id="JSUnusedGlobalSymbols" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unused global symbol</problem_class>
+  <description>Unused function gauss</description>
+  <highlighted_element>gauss</highlighted_element>
+  <language>JavaScript</language>
+  <offset>16</offset>
+  <length>5</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/public/src/audio.js</file>
+  <line>12</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/audio.js" />
+  <problem_class id="JSUnusedGlobalSymbols" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unused global symbol</problem_class>
+  <description>Unused function createAudio</description>
+  <highlighted_element>createAudio</highlighted_element>
+  <language>JavaScript</language>
+  <offset>16</offset>
+  <length>11</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/src/audio.js</file>
+  <line>114</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/audio.js" />
+  <problem_class id="JSUnusedGlobalSymbols" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unused global symbol</problem_class>
+  <description>Unused function musicSpan</description>
+  <highlighted_element>musicSpan</highlighted_element>
+  <language>JavaScript</language>
+  <offset>4</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/src/audio.js</file>
+  <line>123</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/audio.js" />
+  <problem_class id="JSUnusedGlobalSymbols" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unused global symbol</problem_class>
+  <description>Unused function toggleMute</description>
+  <highlighted_element>toggleMute</highlighted_element>
+  <language>JavaScript</language>
+  <offset>4</offset>
+  <length>10</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/public/src/fx.js</file>
+  <line>19</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/fx.js" />
+  <problem_class id="JSUnusedGlobalSymbols" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unused global symbol</problem_class>
+  <description>Unused function createFx</description>
+  <highlighted_element>createFx</highlighted_element>
+  <language>JavaScript</language>
+  <offset>16</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/src/fx.js</file>
+  <line>41</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/fx.js" />
+  <problem_class id="JSUnusedGlobalSymbols" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unused global symbol</problem_class>
+  <description>Unused function resetFx</description>
+  <highlighted_element>resetFx</highlighted_element>
+  <language>JavaScript</language>
+  <offset>16</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/src/fx.js</file>
+  <line>65</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/fx.js" />
+  <problem_class id="JSUnusedGlobalSymbols" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unused global symbol</problem_class>
+  <description>Unused function applyEvents</description>
+  <highlighted_element>applyEvents</highlighted_element>
+  <language>JavaScript</language>
+  <offset>16</offset>
+  <length>11</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/src/fx.js</file>
+  <line>127</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/fx.js" />
+  <problem_class id="JSUnusedGlobalSymbols" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unused global symbol</problem_class>
+  <description>Unused function updateFx</description>
+  <highlighted_element>updateFx</highlighted_element>
+  <language>JavaScript</language>
+  <offset>16</offset>
+  <length>8</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/public/src/share.js</file>
+  <line>15</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/share.js" />
+  <problem_class id="JSUnusedGlobalSymbols" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unused global symbol</problem_class>
+  <description>Unused function encodeCard</description>
+  <highlighted_element>encodeCard</highlighted_element>
+  <language>JavaScript</language>
+  <offset>16</offset>
+  <length>10</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/src/share.js</file>
+  <line>24</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/share.js" />
+  <problem_class id="JSUnusedGlobalSymbols" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unused global symbol</problem_class>
+  <description>Unused function decodeCard</description>
+  <highlighted_element>decodeCard</highlighted_element>
+  <language>JavaScript</language>
+  <offset>16</offset>
+  <length>10</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/src/share.js</file>
+  <line>44</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/share.js" />
+  <problem_class id="JSUnusedGlobalSymbols" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unused global symbol</problem_class>
+  <description>Unused function cardUrl</description>
+  <highlighted_element>cardUrl</highlighted_element>
+  <language>JavaScript</language>
+  <offset>16</offset>
+  <length>7</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/public/src/config.js</file>
+  <line>6</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/config.js" />
+  <problem_class id="JSUnusedGlobalSymbols" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unused global symbol</problem_class>
+  <description>Unused constant ARENA</description>
+  <highlighted_element>ARENA</highlighted_element>
+  <language>JavaScript</language>
+  <offset>13</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/src/config.js</file>
+  <line>17</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/config.js" />
+  <problem_class id="JSUnusedGlobalSymbols" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unused global symbol</problem_class>
+  <description>Unused constant RUN_SECONDS</description>
+  <highlighted_element>RUN_SECONDS</highlighted_element>
+  <language>JavaScript</language>
+  <offset>13</offset>
+  <length>11</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/src/config.js</file>
+  <line>23</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/config.js" />
+  <problem_class id="JSUnusedGlobalSymbols" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unused global symbol</problem_class>
+  <description>Unused constant TUNING</description>
+  <highlighted_element>TUNING</highlighted_element>
+  <language>JavaScript</language>
+  <offset>13</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/src/config.js</file>
+  <line>34</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/config.js" />
+  <problem_class id="JSUnusedGlobalSymbols" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unused global symbol</problem_class>
+  <description>Unused constant SCORE</description>
+  <highlighted_element>SCORE</highlighted_element>
+  <language>JavaScript</language>
+  <offset>13</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/src/config.js</file>
+  <line>55</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/config.js" />
+  <problem_class id="JSUnusedGlobalSymbols" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unused global symbol</problem_class>
+  <description>Unused constant RANKS</description>
+  <highlighted_element>RANKS</highlighted_element>
+  <language>JavaScript</language>
+  <offset>13</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/src/config.js</file>
+  <line>64</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/config.js" />
+  <problem_class id="JSUnusedGlobalSymbols" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unused global symbol</problem_class>
+  <description>Unused constant KIOSK</description>
+  <highlighted_element>KIOSK</highlighted_element>
+  <language>JavaScript</language>
+  <offset>13</offset>
+  <length>5</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/public/src/leaderboard.js</file>
+  <line>24</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/leaderboard.js" />
+  <problem_class id="JSUnusedGlobalSymbols" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unused global symbol</problem_class>
+  <description>Unused function createLeaderboard</description>
+  <highlighted_element>createLeaderboard</highlighted_element>
+  <language>JavaScript</language>
+  <offset>16</offset>
+  <length>17</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/src/leaderboard.js</file>
+  <line>68</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/leaderboard.js" />
+  <problem_class id="JSUnusedGlobalSymbols" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unused global symbol</problem_class>
+  <description>Unused function allTime</description>
+  <highlighted_element>allTime</highlighted_element>
+  <language>JavaScript</language>
+  <offset>4</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/src/leaderboard.js</file>
+  <line>70</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/leaderboard.js" />
+  <problem_class id="JSUnusedGlobalSymbols" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unused global symbol</problem_class>
+  <description>Unused function placeFor</description>
+  <highlighted_element>placeFor</highlighted_element>
+  <language>JavaScript</language>
+  <offset>4</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/src/leaderboard.js</file>
+  <line>71</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/leaderboard.js" />
+  <problem_class id="JSUnusedGlobalSymbols" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unused global symbol</problem_class>
+  <description>Unused function clearToday</description>
+  <highlighted_element>clearToday</highlighted_element>
+  <language>JavaScript</language>
+  <offset>4</offset>
+  <length>10</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/src/leaderboard.js</file>
+  <line>77</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/leaderboard.js" />
+  <problem_class id="JSUnusedGlobalSymbols" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unused global symbol</problem_class>
+  <description>Unused function memoryStorage</description>
+  <highlighted_element>memoryStorage</highlighted_element>
+  <language>JavaScript</language>
+  <offset>16</offset>
+  <length>13</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/public/src/kiosk.js</file>
+  <line>20</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/kiosk.js" />
+  <problem_class id="JSUnusedGlobalSymbols" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unused global symbol</problem_class>
+  <description>Unused function createKiosk</description>
+  <highlighted_element>createKiosk</highlighted_element>
+  <language>JavaScript</language>
+  <offset>16</offset>
+  <length>11</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/src/kiosk.js</file>
+  <line>134</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/kiosk.js" />
+  <problem_class id="JSUnusedGlobalSymbols" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unused global symbol</problem_class>
+  <description>Unused property resetForNextPlayer</description>
+  <highlighted_element>resetForNextPlayer</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>36</offset>
+  <length>18</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/src/kiosk.js</file>
+  <line>134</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/kiosk.js" />
+  <problem_class id="JSUnusedGlobalSymbols" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unused global symbol</problem_class>
+  <description>Unused property startGame</description>
+  <highlighted_element>startGame</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>56</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/src/kiosk.js</file>
+  <line>134</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/kiosk.js" />
+  <problem_class id="JSUnusedGlobalSymbols" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unused global symbol</problem_class>
+  <description>Unused property startAttract</description>
+  <highlighted_element>startAttract</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>67</offset>
+  <length>12</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/public/src/bot.js</file>
+  <line>19</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/bot.js" />
+  <problem_class id="JSUnusedGlobalSymbols" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unused global symbol</problem_class>
+  <description>Unused function createBot</description>
+  <highlighted_element>createBot</highlighted_element>
+  <language>JavaScript</language>
+  <offset>16</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/src/bot.js</file>
+  <line>90</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/bot.js" />
+  <problem_class id="JSUnusedGlobalSymbols" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unused global symbol</problem_class>
+  <description>Unused function playRun</description>
+  <highlighted_element>playRun</highlighted_element>
+  <language>JavaScript</language>
+  <offset>16</offset>
+  <length>7</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/public/src/sim.js</file>
+  <line>50</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/sim.js" />
+  <problem_class id="JSUnusedGlobalSymbols" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unused global symbol</problem_class>
+  <description>Unused function createGame</description>
+  <highlighted_element>createGame</highlighted_element>
+  <language>JavaScript</language>
+  <offset>16</offset>
+  <length>10</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/src/sim.js</file>
+  <line>84</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/sim.js" />
+  <problem_class id="JSUnusedGlobalSymbols" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unused global symbol</problem_class>
+  <description>Unused constant timeLeft</description>
+  <highlighted_element>timeLeft</highlighted_element>
+  <language>JavaScript</language>
+  <offset>13</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/src/sim.js</file>
+  <line>326</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/sim.js" />
+  <problem_class id="JSUnusedGlobalSymbols" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unused global symbol</problem_class>
+  <description>Unused function summarize</description>
+  <highlighted_element>summarize</highlighted_element>
+  <language>JavaScript</language>
+  <offset>16</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/src/sim.js</file>
+  <line>368</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/sim.js" />
+  <problem_class id="JSUnusedGlobalSymbols" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unused global symbol</problem_class>
+  <description>Unused function coachTip</description>
+  <highlighted_element>coachTip</highlighted_element>
+  <language>JavaScript</language>
+  <offset>16</offset>
+  <length>8</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>2236</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSUnusedGlobalSymbols" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unused global symbol</problem_class>
+  <description>Unused default export</description>
+  <highlighted_element>export default</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>0</offset>
+  <length>14</length>
+</problem>
+</problems>

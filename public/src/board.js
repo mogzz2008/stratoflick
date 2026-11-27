@@ -4,7 +4,14 @@ import { createLeaderboard, dayKey, STORE_KEY } from './leaderboard.js';
 const board = createLeaderboard(localStorage);
 const $ = (s) => /** @type {HTMLElement} */ (document.querySelector(s));
 let lastTop = '';
+const todayEl = $('#today');
+const allEl = $('#all');
 
+/**
+ * @param {import('./leaderboard.js').Entry | undefined} e
+ * @param {number} i
+ * @param {boolean} withMeta
+ */
 function row(e, i, withMeta) {
   const li = document.createElement('li');
   if (i === 0) li.className = 'p1';
@@ -19,13 +26,13 @@ function row(e, i, withMeta) {
 export function draw() {
   const today = board.today(10);
   const all = board.allTime(5);
-  $('#today').replaceChildren(...Array.from({ length: 10 }, (_, i) => row(today[i], i, true)));
-  $('#all').replaceChildren(...Array.from({ length: 5 }, (_, i) => row(all[i], i, false)));
+  todayEl.replaceChildren(...Array.from({ length: 10 }, (_, i) => row(today[i], i, true)));
+  allEl.replaceChildren(...Array.from({ length: 5 }, (_, i) => row(all[i], i, false)));
   const newest = today.length ? today.reduce((a, b) => (b.ts > a.ts ? b : a)) : null;
   const key = newest ? `${newest.ts}` : '';
   if (key && key !== lastTop && lastTop) {
     const idx = today.indexOf(newest);
-    $('#today').children[idx]?.classList.add('new');
+    todayEl.children[idx]?.classList.add('new');
   }
   lastTop = key;
   $('#day').textContent = dayKey(new Date());

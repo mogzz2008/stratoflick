@@ -15,7 +15,10 @@ export function sanitizeInitials(s) {
   return clean.padEnd(3, '-');
 }
 
-/** @typedef {{initials:string, score:number, rank:string, accuracy:number, reactionMs:number, day:string, ts:number}} Entry */
+/**
+ * @typedef {{initials:string, score:number, rank:string, accuracy:number, reactionMs:number, day:string, ts:number}} Entry
+ * @typedef {{entry:Entry, saved:boolean, todayPlace:number, allTimePlace:number, todayCount:number}} AddResult
+ */
 
 /**
  * @param {{getItem(k:string):string|null, setItem(k:string,v:string):void, removeItem?(k:string):void}} storage
@@ -44,6 +47,7 @@ export function createLeaderboard(storage, now = () => new Date()) {
     /**
      * Record a finished run; returns its 1-based place today and all-time.
      * @param {{initials:string, score:number, rank:string, accuracy:number, reactionMs:number}} e
+     * @returns {AddResult}
      */
     add(e) {
       const d = now();

@@ -27,7 +27,7 @@ export function createKiosk(deps) {
     idle: 0,
     initials: { chars: ['A', 'A', 'A'], cursor: 0 },
     /** @type {import('./sim.js').Summary | null} */ summary: null,
-    /** @type {ReturnType<ReturnType<typeof import('./leaderboard.js').createLeaderboard>['add']> | null} */ saved: null,
+    /** @type {import('./leaderboard.js').AddResult | null} */ saved: null,
     previewPlace: 0,
     /** @type {import('./sim.js').Game | null} */ attractGame: null,
     /** @type {ReturnType<typeof createBot> | null} */ attractBot: null,
@@ -76,7 +76,8 @@ export function createKiosk(deps) {
 
   /**
    * Advance one frame.
-   * @param {number} dt @param {KioskInput} input
+   * @param {number} dt
+   * @param {KioskInput} input
    * @returns {{events: import('./sim.js').GameEvent[], screenChanged: boolean}}
    */
   function update(dt, input) {

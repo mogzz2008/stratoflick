@@ -23,7 +23,9 @@ export const multFor = (combo) => Math.min(SCORE.maxMult, 1 + Math.floor(combo /
 
 /**
  * Points for clicking an orb.
- * @param {number} age seconds since spawn @param {number} life @param {number} distFrac hit distance / radius
+ * @param {number} age seconds since spawn
+ * @param {number} life seconds the target lives
+ * @param {number} distFrac hit distance / radius
  */
 export function orbPoints(age, life, distFrac) {
   const speed = Math.max(0, 1 - age / life) * SCORE.speedBonus;
@@ -216,7 +218,9 @@ function handleClick(g, x, y, events) {
 
 /**
  * Advance the simulation.
- * @param {Game} g @param {number} dt seconds @param {Input} input
+ * @param {Game} g
+ * @param {number} dt seconds
+ * @param {Input} input
  * @returns {GameEvent[]}
  */
 export function step(g, dt, input) {

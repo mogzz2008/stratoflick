@@ -1,0 +1,553 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>84</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSEqualityComparisonWithCoercion" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Equality operator may cause type coercion</problem_class>
+  <description>Comparison c == 0 may cause unexpected type coercion</description>
+  <highlighted_element>c == 0</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>35</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>84</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSEqualityComparisonWithCoercion" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Equality operator may cause type coercion</problem_class>
+  <description>Comparison c == 6 may cause unexpected type coercion</description>
+  <highlighted_element>c == 6</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>45</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>85</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSEqualityComparisonWithCoercion" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Equality operator may cause type coercion</problem_class>
+  <description>Comparison r == 0 may cause unexpected type coercion</description>
+  <highlighted_element>r == 0</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>37</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>85</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSEqualityComparisonWithCoercion" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Equality operator may cause type coercion</problem_class>
+  <description>Comparison r == 6 may cause unexpected type coercion</description>
+  <highlighted_element>r == 6</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>47</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>106</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSEqualityComparisonWithCoercion" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Equality operator may cause type coercion</problem_class>
+  <description>Comparison i == 0 may cause unexpected type coercion</description>
+  <highlighted_element>i == 0</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>10</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>121</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSEqualityComparisonWithCoercion" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Equality operator may cause type coercion</problem_class>
+  <description>Comparison r % 2 == 0 may cause unexpected type coercion</description>
+  <highlighted_element>r % 2 == 0</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>24</offset>
+  <length>10</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>128</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSEqualityComparisonWithCoercion" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Equality operator may cause type coercion</problem_class>
+  <description>Comparison c % 2 == 0 may cause unexpected type coercion</description>
+  <highlighted_element>c % 2 == 0</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>24</offset>
+  <length>10</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>151</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSEqualityComparisonWithCoercion" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Equality operator may cause type coercion</problem_class>
+  <description>Comparison r == -2 may cause unexpected type coercion</description>
+  <highlighted_element>r == -2</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>16</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>151</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSEqualityComparisonWithCoercion" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Equality operator may cause type coercion</problem_class>
+  <description>Comparison r == 2 may cause unexpected type coercion</description>
+  <highlighted_element>r == 2</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>27</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>151</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSEqualityComparisonWithCoercion" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Equality operator may cause type coercion</problem_class>
+  <description>Comparison c == -2 may cause unexpected type coercion</description>
+  <highlighted_element>c == -2</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>37</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>151</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSEqualityComparisonWithCoercion" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Equality operator may cause type coercion</problem_class>
+  <description>Comparison c == 2 may cause unexpected type coercion</description>
+  <highlighted_element>c == 2</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>48</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>152</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSEqualityComparisonWithCoercion" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Equality operator may cause type coercion</problem_class>
+  <description>Comparison r == 0 may cause unexpected type coercion</description>
+  <highlighted_element>r == 0</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>20</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>152</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSEqualityComparisonWithCoercion" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Equality operator may cause type coercion</problem_class>
+  <description>Comparison c == 0 may cause unexpected type coercion</description>
+  <highlighted_element>c == 0</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>30</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>168</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSEqualityComparisonWithCoercion" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Equality operator may cause type coercion</problem_class>
+  <description>Comparison ( (bits &gt;&gt; i) &amp; 1) == 1 may cause unexpected type coercion</description>
+  <highlighted_element>( (bits &gt;&gt; i) &amp; 1) == 1</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>28</offset>
+  <length>23</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>173</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSEqualityComparisonWithCoercion" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Equality operator may cause type coercion</problem_class>
+  <description>Comparison ( (bits &gt;&gt; i) &amp; 1) == 1 may cause unexpected type coercion</description>
+  <highlighted_element>( (bits &gt;&gt; i) &amp; 1) == 1</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>28</offset>
+  <length>23</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>186</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSEqualityComparisonWithCoercion" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Equality operator may cause type coercion</problem_class>
+  <description>Comparison ( (bits &gt;&gt; i) &amp; 1) == 1 may cause unexpected type coercion</description>
+  <highlighted_element>( (bits &gt;&gt; i) &amp; 1) == 1</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>28</offset>
+  <length>23</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>200</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSEqualityComparisonWithCoercion" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Equality operator may cause type coercion</problem_class>
+  <description>Comparison ( (bits &gt;&gt; i) &amp; 1) == 1 may cause unexpected type coercion</description>
+  <highlighted_element>( (bits &gt;&gt; i) &amp; 1) == 1</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>28</offset>
+  <length>23</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>225</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSEqualityComparisonWithCoercion" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Equality operator may cause type coercion</problem_class>
+  <description>Comparison col == 6 may cause unexpected type coercion</description>
+  <highlighted_element>col == 6</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>10</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>236</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSEqualityComparisonWithCoercion" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Equality operator may cause type coercion</problem_class>
+  <description>Comparison ( (data[byteIndex] &gt;&gt;&gt; bitIndex) &amp; 1) == 1 may cause unexpected type coercion</description>
+  <highlighted_element>( (data[byteIndex] &gt;&gt;&gt; bitIndex) &amp; 1) == 1</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>23</offset>
+  <length>42</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>248</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSEqualityComparisonWithCoercion" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Equality operator may cause type coercion</problem_class>
+  <description>Comparison bitIndex == -1 may cause unexpected type coercion</description>
+  <highlighted_element>bitIndex == -1</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>16</offset>
+  <length>14</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>364</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSEqualityComparisonWithCoercion" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Equality operator may cause type coercion</problem_class>
+  <description>Comparison buffer.getLengthInBits() % 8 != 0 may cause unexpected type coercion</description>
+  <highlighted_element>buffer.getLengthInBits() % 8 != 0</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>11</offset>
+  <length>33</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>763</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSEqualityComparisonWithCoercion" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Equality operator may cause type coercion</problem_class>
+  <description>Comparison b == -1 may cause unexpected type coercion</description>
+  <highlighted_element>b == -1</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>10</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>771</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSEqualityComparisonWithCoercion" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Equality operator may cause type coercion</problem_class>
+  <description>Comparison b0 == -1 may cause unexpected type coercion</description>
+  <highlighted_element>b0 == -1</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>10</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>780</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSEqualityComparisonWithCoercion" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Equality operator may cause type coercion</problem_class>
+  <description>Comparison count != numChars may cause unexpected type coercion</description>
+  <highlighted_element>count != numChars</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>8</offset>
+  <length>17</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>798</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSEqualityComparisonWithCoercion" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Equality operator may cause type coercion</problem_class>
+  <description>Comparison (b &amp; 0xff) == b may cause unexpected type coercion</description>
+  <highlighted_element>(b &amp; 0xff) == b</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>15</offset>
+  <length>15</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>908</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSEqualityComparisonWithCoercion" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Equality operator may cause type coercion</problem_class>
+  <description>Comparison data != 0 may cause unexpected type coercion</description>
+  <highlighted_element>data != 0</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>11</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>940</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSEqualityComparisonWithCoercion" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Equality operator may cause type coercion</problem_class>
+  <description>Comparison (i + j) % 2 == 0 may cause unexpected type coercion</description>
+  <highlighted_element>(i + j) % 2 == 0</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>37</offset>
+  <length>16</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>942</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSEqualityComparisonWithCoercion" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Equality operator may cause type coercion</problem_class>
+  <description>Comparison i % 2 == 0 may cause unexpected type coercion</description>
+  <highlighted_element>i % 2 == 0</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>37</offset>
+  <length>10</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>944</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSEqualityComparisonWithCoercion" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Equality operator may cause type coercion</problem_class>
+  <description>Comparison j % 3 == 0 may cause unexpected type coercion</description>
+  <highlighted_element>j % 3 == 0</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>37</offset>
+  <length>10</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>946</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSEqualityComparisonWithCoercion" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Equality operator may cause type coercion</problem_class>
+  <description>Comparison (i + j) % 3 == 0 may cause unexpected type coercion</description>
+  <highlighted_element>(i + j) % 3 == 0</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>37</offset>
+  <length>16</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>948</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSEqualityComparisonWithCoercion" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Equality operator may cause type coercion</problem_class>
+  <description>Comparison (Math.floor(i / 2) + Math.floor(j / 3) ) % 2 == 0 may cause unexpected type coercion</description>
+  <highlighted_element>(Math.floor(i / 2) + Math.floor(j / 3) ) % 2 == 0</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>37</offset>
+  <length>49</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>950</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSEqualityComparisonWithCoercion" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Equality operator may cause type coercion</problem_class>
+  <description>Comparison (i * j) % 2 + (i * j) % 3 == 0 may cause unexpected type coercion</description>
+  <highlighted_element>(i * j) % 2 + (i * j) % 3 == 0</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>37</offset>
+  <length>30</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>952</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSEqualityComparisonWithCoercion" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Equality operator may cause type coercion</problem_class>
+  <description>Comparison ( (i * j) % 2 + (i * j) % 3) % 2 == 0 may cause unexpected type coercion</description>
+  <highlighted_element>( (i * j) % 2 + (i * j) % 3) % 2 == 0</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>37</offset>
+  <length>37</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>954</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSEqualityComparisonWithCoercion" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Equality operator may cause type coercion</problem_class>
+  <description>Comparison ( (i * j) % 3 + (i + j) % 2) % 2 == 0 may cause unexpected type coercion</description>
+  <highlighted_element>( (i * j) % 3 + (i + j) % 2) % 2 == 0</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>37</offset>
+  <length>37</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>1041</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSEqualityComparisonWithCoercion" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Equality operator may cause type coercion</problem_class>
+  <description>Comparison r == 0 may cause unexpected type coercion</description>
+  <highlighted_element>r == 0</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>16</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>1041</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSEqualityComparisonWithCoercion" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Equality operator may cause type coercion</problem_class>
+  <description>Comparison c == 0 may cause unexpected type coercion</description>
+  <highlighted_element>c == 0</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>26</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>1045</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSEqualityComparisonWithCoercion" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Equality operator may cause type coercion</problem_class>
+  <description>Comparison dark == qrcode.isDark(row + r, col + c) may cause unexpected type coercion</description>
+  <highlighted_element>dark == qrcode.isDark(row + r, col + c)</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>16</offset>
+  <length>39</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>1066</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSEqualityComparisonWithCoercion" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Equality operator may cause type coercion</problem_class>
+  <description>Comparison count == 0 may cause unexpected type coercion</description>
+  <highlighted_element>count == 0</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>12</offset>
+  <length>10</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>1066</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSEqualityComparisonWithCoercion" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Equality operator may cause type coercion</problem_class>
+  <description>Comparison count == 4 may cause unexpected type coercion</description>
+  <highlighted_element>count == 4</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>26</offset>
+  <length>10</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>1185</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSEqualityComparisonWithCoercion" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Equality operator may cause type coercion</problem_class>
+  <description>Comparison num[offset] == 0 may cause unexpected type coercion</description>
+  <highlighted_element>num[offset] == 0</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>34</offset>
+  <length>16</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>1568</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSEqualityComparisonWithCoercion" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Equality operator may cause type coercion</problem_class>
+  <description>Comparison ( (_buffer[bufIndex] &gt;&gt;&gt; (7 - index % 8) ) &amp; 1) == 1 may cause unexpected type coercion</description>
+  <highlighted_element>( (_buffer[bufIndex] &gt;&gt;&gt; (7 - index % 8) ) &amp; 1) == 1</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>11</offset>
+  <length>52</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>1573</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSEqualityComparisonWithCoercion" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Equality operator may cause type coercion</problem_class>
+  <description>Comparison ( (num &gt;&gt;&gt; (length - i - 1) ) &amp; 1) == 1 may cause unexpected type coercion</description>
+  <highlighted_element>( (num &gt;&gt;&gt; (length - i - 1) ) &amp; 1) == 1</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>20</offset>
+  <length>39</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>1629</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSEqualityComparisonWithCoercion" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Equality operator may cause type coercion</problem_class>
+  <description>Comparison data.length - i == 1 may cause unexpected type coercion</description>
+  <highlighted_element>data.length - i == 1</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>10</offset>
+  <length>20</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>1631</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSEqualityComparisonWithCoercion" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Equality operator may cause type coercion</problem_class>
+  <description>Comparison data.length - i == 2 may cause unexpected type coercion</description>
+  <highlighted_element>data.length - i == 2</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>17</offset>
+  <length>20</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>1760</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSEqualityComparisonWithCoercion" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Equality operator may cause type coercion</problem_class>
+  <description>Comparison test.length != 2 may cause unexpected type coercion</description>
+  <highlighted_element>test.length != 2</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>8</offset>
+  <length>16</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>1760</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSEqualityComparisonWithCoercion" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Equality operator may cause type coercion</problem_class>
+  <description>Comparison ( (test[0] &lt;&lt; 8) | test[1]) != code may cause unexpected type coercion</description>
+  <highlighted_element>( (test[0] &lt;&lt; 8) | test[1]) != code</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>28</offset>
+  <length>35</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>1893</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSEqualityComparisonWithCoercion" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Equality operator may cause type coercion</problem_class>
+  <description>Comparison n == 62 may cause unexpected type coercion</description>
+  <highlighted_element>n == 62</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>15</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>1895</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSEqualityComparisonWithCoercion" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Equality operator may cause type coercion</problem_class>
+  <description>Comparison n == 63 may cause unexpected type coercion</description>
+  <highlighted_element>n == 63</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>15</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>1922</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSEqualityComparisonWithCoercion" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Equality operator may cause type coercion</problem_class>
+  <description>Comparison _length % 3 != 0 may cause unexpected type coercion</description>
+  <highlighted_element>_length % 3 != 0</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>8</offset>
+  <length>16</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>1956</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSEqualityComparisonWithCoercion" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Equality operator may cause type coercion</problem_class>
+  <description>Comparison _buflen == 0 may cause unexpected type coercion</description>
+  <highlighted_element>_buflen == 0</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>12</offset>
+  <length>12</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>1965</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSEqualityComparisonWithCoercion" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Equality operator may cause type coercion</problem_class>
+  <description>Comparison c == '=' may cause unexpected type coercion</description>
+  <highlighted_element>c == '='</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>10</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>1989</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSEqualityComparisonWithCoercion" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Equality operator may cause type coercion</problem_class>
+  <description>Comparison c == 0x2b may cause unexpected type coercion</description>
+  <highlighted_element>c == 0x2b</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>15</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>1991</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSEqualityComparisonWithCoercion" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Equality operator may cause type coercion</problem_class>
+  <description>Comparison c == 0x2f may cause unexpected type coercion</description>
+  <highlighted_element>c == 0x2f</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>15</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>2095</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSEqualityComparisonWithCoercion" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Equality operator may cause type coercion</problem_class>
+  <description>Comparison (data &gt;&gt;&gt; length) != 0 may cause unexpected type coercion</description>
+  <highlighted_element>(data &gt;&gt;&gt; length) != 0</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>11</offset>
+  <length>22</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>2161</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSEqualityComparisonWithCoercion" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Equality operator may cause type coercion</problem_class>
+  <description>Comparison table.size() == (1 &lt;&lt; bitLength) may cause unexpected type coercion</description>
+  <highlighted_element>table.size() == (1 &lt;&lt; bitLength)</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>14</offset>
+  <length>32</length>
+</problem>
+</problems>

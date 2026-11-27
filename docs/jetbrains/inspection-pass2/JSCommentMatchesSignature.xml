@@ -1,0 +1,54 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/public/src/kiosk.js</file>
+  <line>82</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/kiosk.js" />
+  <problem_class id="JSCommentMatchesSignature" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Mismatched JSDoc and function signature</problem_class>
+  <description>Parameter input is not described in JSDoc</description>
+  <highlighted_element>input</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>22</offset>
+  <length>5</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/public/src/sim.js</file>
+  <line>28</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/sim.js" />
+  <problem_class id="JSCommentMatchesSignature" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Mismatched JSDoc and function signature</problem_class>
+  <description>Parameter life is not described in JSDoc</description>
+  <highlighted_element>life</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>31</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/src/sim.js</file>
+  <line>28</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/sim.js" />
+  <problem_class id="JSCommentMatchesSignature" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Mismatched JSDoc and function signature</problem_class>
+  <description>Parameter distFrac is not described in JSDoc</description>
+  <highlighted_element>distFrac</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>37</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/src/sim.js</file>
+  <line>222</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/sim.js" />
+  <problem_class id="JSCommentMatchesSignature" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Mismatched JSDoc and function signature</problem_class>
+  <description>Parameter dt is not described in JSDoc</description>
+  <highlighted_element>dt</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>24</offset>
+  <length>2</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/src/sim.js</file>
+  <line>222</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/src/sim.js" />
+  <problem_class id="JSCommentMatchesSignature" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Mismatched JSDoc and function signature</problem_class>
+  <description>Parameter input is not described in JSDoc</description>
+  <highlighted_element>input</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>28</offset>
+  <length>5</length>
+</problem>
+</problems>

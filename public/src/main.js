@@ -232,7 +232,7 @@ function drawQr(cv, text) {
 }
 
 function showResults() {
-  const s = /** @type {NonNullable<typeof kiosk.state.summary>} */ (kiosk.state.summary);
+  const s = /** @type {import('./sim.js').Summary} */ (kiosk.state.summary);
   countUp = { t: 0, to: s.score };
   ui.rScore.textContent = '0';
   ui.rRank.textContent = s.rank;
@@ -253,8 +253,8 @@ function showResults() {
 
 function showSaved() {
   const st = kiosk.state;
-  const sv = /** @type {NonNullable<typeof st.saved>} */ (st.saved);
-  const s = /** @type {NonNullable<typeof st.summary>} */ (st.summary);
+  const sv = /** @type {import('./leaderboard.js').AddResult} */ (st.saved);
+  const s = /** @type {import('./sim.js').Summary} */ (st.summary);
   ui.entry.hidden = true;
   ui.saved.hidden = false;
   ui.sPlace.textContent = `#${sv.todayPlace} TODAY`;
@@ -338,6 +338,8 @@ function frame(dt, draw = true) {
     audio.music(true, g && g.phase === 'play' ? g.stageIdx : 0);
   } else if (st.screen !== 'results') audio.music(false);
 
+  hooks.lastEvents = st.screen === 'game' ? events : [];
+  hooks.lastCombo = g ? g.combo : 0;
   applyEvents(fx, events, { stages: STAGES });
   updateFx(fx, dt, g);
   if (g) shownScore += (g.score - shownScore) * Math.min(1, dt * 12);
@@ -355,6 +357,8 @@ window.addEventListener('storage', (e) => { if (e.key === 'stratoflick.v1.board'
 
 /** Test / capture hooks (read-only views plus frame stepping in capture mode). */
 const hooks = {
+  /** @type {import('./sim.js').GameEvent[]} */ lastEvents: [],
+  lastCombo: 0,
   kiosk, leaderboard, fx, pointer, dayKey, LETTERS,
   get screen() { return kiosk.state.screen; },
   /** Queue a kiosk action ('start', 'reset', 'confirm', 'type:A', 'next', ...). */
