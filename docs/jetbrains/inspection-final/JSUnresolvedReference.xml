@@ -1,0 +1,23 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>501</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSUnresolvedReference" severity="WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable cellSize</description>
+  <highlighted_element>cellSize</highlighted_element>
+  <language>JavaScript</language>
+  <offset>22</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/public/vendor/qrcode.js</file>
+  <line>527</line>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/public/vendor/qrcode.js" />
+  <problem_class id="JSUnresolvedReference" severity="WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable scalable</description>
+  <highlighted_element>scalable</highlighted_element>
+  <language>JavaScript</language>
+  <offset>19</offset>
+  <length>8</length>
+</problem>
+</problems>

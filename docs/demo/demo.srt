@@ -1,0 +1,63 @@
+1
+00:00:00,300 --> 00:00:05,892
+Ninety seconds. Three skills. One leaderboard. This is STRATOFLICK!
+
+2
+00:00:06,142 --> 00:00:10,510
+When nobody's playing, it plays itself: a live demo run that pulls the line in.
+
+3
+00:00:10,900 --> 00:00:15,172
+One click and you're in. No tutorial. Three, two, one.
+
+4
+00:00:15,422 --> 00:00:23,150
+Trial one: FLICK! Snap to the orbs. Faster hits and dead-center bullseyes score more, and every eight clean hits pumps your combo.
+
+5
+00:00:27,500 --> 00:00:32,036
+Miss, or let an orb fade, and the streak is gone. Every click counts.
+
+6
+00:00:46,233 --> 00:00:51,825
+Trial two: TRACK! Ride the wisp to drain it. It speeds up and turns, so stay glued to it.
+
+7
+00:01:00,633 --> 00:01:03,801
+This is the same tracking skill you use on a strafing opponent.
+
+8
+00:01:17,500 --> 00:01:23,932
+Trial three: STORM! Blue and gold are points. Red storm cells cost three hundred and your whole streak.
+
+9
+00:01:31,900 --> 00:01:37,372
+Gold stars are rare and worth a fortune. Lightning flashes, the clock ticks down. Hold your nerve!
+
+10
+00:01:49,033 --> 00:01:53,977
+Time! You get a rank, a four-skill profile, and a coaching tip for your weakest skill.
+
+11
+00:01:54,227 --> 00:01:58,139
+Punch in three initials, and the QR code puts your stat card on your phone.
+
+12
+00:01:58,912 --> 00:02:05,080
+A second screen shows the live booth leaderboard. It's stored on the booth PC, so it runs with zero Wi-Fi.
+
+13
+00:02:09,380 --> 00:02:17,372
+It's built for a real event floor: one-key reset for the next player, idle auto-reset, mouse, touch and gamepad, at sixty frames per second.
+
+14
+00:02:18,472 --> 00:02:27,208
+Built with IntelliJ IDEA. Three headless inspection passes took a hundred eighty-seven findings down to zero real ones, including a swapped parameter in the docs.
+
+15
+00:02:28,308 --> 00:02:36,828
+An AI coding agent wrote four hundred bot playtests per change. First-timers went from six percent of a pro's score to fifteen, and luck stopped deciding runs.
+
+16
+00:02:37,828 --> 00:02:41,260
+STRATOFLICK. Step up, flick fast, own the sky!

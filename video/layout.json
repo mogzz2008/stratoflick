@@ -1,0 +1,119 @@
+{
+ "total": 162.16000000000005,
+ "hold": 1.612000000000009,
+ "marks": {
+  "title": 0,
+  "attract": 4.5,
+  "start": 10.5,
+  "results": 108.733,
+  "initials": 111.7,
+  "saved": 113.5,
+  "stage0": 13.5,
+  "stage1": 45.633,
+  "stage2": 76.9,
+  "board": 118.61200000000001,
+  "card": 125.88000000000001,
+  "booth": 129.08,
+  "jetbrains": 138.17200000000003,
+  "balance": 148.00800000000004,
+  "end": 157.62800000000004
+ },
+ "lines": [
+  {
+   "id": "l00",
+   "t": 0.3,
+   "len": 5.592,
+   "text": "Ninety seconds. Three skills. One leaderboard. This is STRATOFLICK!"
+  },
+  {
+   "id": "l01",
+   "t": 6.1419999999999995,
+   "len": 4.368,
+   "text": "When nobody's playing, it plays itself: a live demo run that pulls the line in."
+  },
+  {
+   "id": "l02",
+   "t": 10.9,
+   "len": 4.272,
+   "text": "One click and you're in. No tutorial. Three, two, one."
+  },
+  {
+   "id": "l03",
+   "t": 15.422,
+   "len": 7.728,
+   "text": "Trial one: FLICK! Snap to the orbs. Faster hits and dead-center bullseyes score more, and every eight clean hits pumps your combo."
+  },
+  {
+   "id": "l04",
+   "t": 27.5,
+   "len": 4.536,
+   "text": "Miss, or let an orb fade, and the streak is gone. Every click counts."
+  },
+  {
+   "id": "l05",
+   "t": 46.233000000000004,
+   "len": 5.592,
+   "text": "Trial two: TRACK! Ride the wisp to drain it. It speeds up and turns, so stay glued to it."
+  },
+  {
+   "id": "l06",
+   "t": 60.633,
+   "len": 3.168,
+   "text": "This is the same tracking skill you use on a strafing opponent."
+  },
+  {
+   "id": "l07",
+   "t": 77.5,
+   "len": 6.432,
+   "text": "Trial three: STORM! Blue and gold are points. Red storm cells cost three hundred and your whole streak."
+  },
+  {
+   "id": "l08",
+   "t": 91.9,
+   "len": 5.472,
+   "text": "Gold stars are rare and worth a fortune. Lightning flashes, the clock ticks down. Hold your nerve!"
+  },
+  {
+   "id": "l09",
+   "t": 109.033,
+   "len": 4.944,
+   "text": "Time! You get a rank, a four-skill profile, and a coaching tip for your weakest skill."
+  },
+  {
+   "id": "l10",
+   "t": 114.227,
+   "len": 3.912,
+   "text": "Punch in three initials, and the QR code puts your stat card on your phone."
+  },
+  {
+   "id": "l11",
+   "t": 118.912,
+   "len": 6.168,
+   "text": "A second screen shows the live booth leaderboard. It's stored on the booth PC, so it runs with zero Wi-Fi."
+  },
+  {
+   "id": "l12",
+   "t": 129.38000000000002,
+   "len": 7.992,
+   "text": "It's built for a real event floor: one-key reset for the next player, idle auto-reset, mouse, touch and gamepad, at sixty frames per second."
+  },
+  {
+   "id": "l13",
+   "t": 138.47200000000004,
+   "len": 8.736,
+   "text": "Built with IntelliJ IDEA. Three headless inspection passes took a hundred eighty-seven findings down to zero real ones, including a swapped parameter in the docs."
+  },
+  {
+   "id": "l14",
+   "t": 148.30800000000005,
+   "len": 8.52,
+   "text": "An AI coding agent wrote four hundred bot playtests per change. First-timers went from six percent of a pro's score to fifteen, and luck stopped deciding runs."
+  },
+  {
+   "id": "l15",
+   "t": 157.82800000000003,
+   "len": 3.432,
+   "text": "STRATOFLICK. Step up, flick fast, own the sky!"
+  }
+ ]
+}

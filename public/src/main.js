@@ -311,6 +311,7 @@ function frame(dt, draw = true) {
   active = false;
 
   const st = kiosk.state;
+  /** @type {import('./sim.js').Game | null} */
   const g = st.screen === 'attract' ? st.attractGame : st.game;
   if (st.screen !== lastScreen || (st.screen === 'attract' && st !== st0) || (st.screen === 'game' && st !== st0)) {
     if (st.screen !== 'game' && st.screen !== 'attract') resetFx(fx);

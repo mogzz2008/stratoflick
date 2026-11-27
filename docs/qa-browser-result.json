@@ -1,14 +1,14 @@
 {
-  "when": "2026-11-27T09:29:56.948Z",
+  "when": "2026-11-27T10:05:29.398Z",
   "passed": 22,
   "failed": 0,
   "soak": {
     "sessions": 25,
-    "seconds": 31,
+    "seconds": 32,
     "heapMB0": 0.8,
-    "heapMB1": 1.5,
+    "heapMB1": 1.6,
     "nodes0": 290,
-    "nodes1": 339,
+    "nodes1": 344,
     "entries": 25,
     "particlesMax": 600
   },

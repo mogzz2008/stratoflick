@@ -2,6 +2,7 @@
 import { createLeaderboard, dayKey, STORE_KEY } from './leaderboard.js';
 
 const board = createLeaderboard(localStorage);
+const num = new Intl.NumberFormat('en-US');
 const $ = (s) => /** @type {HTMLElement} */ (document.querySelector(s));
 let lastTop = '';
 const todayEl = $('#today');
@@ -18,7 +19,7 @@ function row(e, i, withMeta) {
   const pos = document.createElement('span'); pos.className = 'pos'; pos.textContent = String(i + 1);
   const ini = document.createElement('span'); ini.className = 'ini'; ini.textContent = e ? e.initials : '---';
   if (e && withMeta) { const m = document.createElement('span'); m.className = 'meta'; m.textContent = `${e.rank} · ${e.accuracy}% acc`; ini.appendChild(m); }
-  const sc = document.createElement('span'); sc.textContent = e ? e.score.toLocaleString('en-US') : '';
+  const sc = document.createElement('span'); sc.textContent = e ? num.format(e.score) : '';
   li.append(pos, ini, sc);
   return li;
 }

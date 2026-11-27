@@ -1,0 +1,1950 @@
+{
+ "fps": 30,
+ "marks": {
+  "title": 0,
+  "attract": 4.5,
+  "start": 10.5,
+  "results": 108.733,
+  "initials": 111.7,
+  "saved": 113.5
+ },
+ "events": [
+  {
+   "t": 11.5,
+   "type": "tick",
+   "pts": 2,
+   "combo": 0
+  },
+  {
+   "t": 12.5,
+   "type": "tick",
+   "pts": 1,
+   "combo": 0
+  },
+  {
+   "t": 13.5,
+   "type": "stage",
+   "stage": 0,
+   "combo": 0
+  },
+  {
+   "t": 13.833,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 0
+  },
+  {
+   "t": 14.233,
+   "type": "hit",
+   "x": 900.6982279223294,
+   "y": 334.16964439652884,
+   "pts": 247,
+   "mult": 1,
+   "bullseye": false,
+   "combo": 1
+  },
+  {
+   "t": 14.7,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 1
+  },
+  {
+   "t": 15.167,
+   "type": "hit",
+   "x": 420.25879837805917,
+   "y": 352.9069123575597,
+   "pts": 296,
+   "mult": 1,
+   "bullseye": true,
+   "combo": 2
+  },
+  {
+   "t": 15.633,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 2
+  },
+  {
+   "t": 16.067,
+   "type": "hit",
+   "x": 875.0602418239149,
+   "y": 543.253914667588,
+   "pts": 245,
+   "mult": 1,
+   "bullseye": false,
+   "combo": 3
+  },
+  {
+   "t": 16.5,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 3
+  },
+  {
+   "t": 16.933,
+   "type": "hit",
+   "x": 1115.8757011535276,
+   "y": 272.9559748276427,
+   "pts": 246,
+   "mult": 1,
+   "bullseye": false,
+   "combo": 4
+  },
+  {
+   "t": 17.4,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 4
+  },
+  {
+   "t": 17.833,
+   "type": "hit",
+   "x": 410.8177668248776,
+   "y": 410.967209555057,
+   "pts": 245,
+   "mult": 1,
+   "bullseye": false,
+   "combo": 5
+  },
+  {
+   "t": 18.267,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 5
+  },
+  {
+   "t": 18.733,
+   "type": "hit",
+   "x": 1072.0469744747015,
+   "y": 575.2832443797981,
+   "pts": 295,
+   "mult": 1,
+   "bullseye": true,
+   "combo": 6
+  },
+  {
+   "t": 19.167,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 6
+  },
+  {
+   "t": 19.567,
+   "type": "hit",
+   "x": 1112.7074897624998,
+   "y": 297.51191701420333,
+   "pts": 297,
+   "mult": 1,
+   "bullseye": true,
+   "combo": 7
+  },
+  {
+   "t": 20.067,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 7
+  },
+  {
+   "t": 20.533,
+   "type": "combo",
+   "mult": 2,
+   "x": 567.0306292009228,
+   "y": 262.8290976846806,
+   "combo": 8
+  },
+  {
+   "t": 20.533,
+   "type": "hit",
+   "x": 578.195699161383,
+   "y": 266.675864076387,
+   "pts": 588,
+   "mult": 2,
+   "bullseye": true,
+   "combo": 8
+  },
+  {
+   "t": 20.967,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 8
+  },
+  {
+   "t": 21.4,
+   "type": "hit",
+   "x": 294.2273287214964,
+   "y": 202.38574054687598,
+   "pts": 490,
+   "mult": 2,
+   "bullseye": false,
+   "combo": 9
+  },
+  {
+   "t": 21.8,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 9
+  },
+  {
+   "t": 22.233,
+   "type": "hit",
+   "x": 571.168777146264,
+   "y": 523.5994881910467,
+   "pts": 590,
+   "mult": 2,
+   "bullseye": true,
+   "combo": 10
+  },
+  {
+   "t": 22.667,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 10
+  },
+  {
+   "t": 23.1,
+   "type": "hit",
+   "x": 1027.8704143211157,
+   "y": 404.06375667248983,
+   "pts": 590,
+   "mult": 2,
+   "bullseye": true,
+   "combo": 11
+  },
+  {
+   "t": 23.533,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 11
+  },
+  {
+   "t": 24.067,
+   "type": "hit",
+   "x": 122.9396337951613,
+   "y": 332.75696730680346,
+   "pts": 480,
+   "mult": 2,
+   "bullseye": false,
+   "combo": 12
+  },
+  {
+   "t": 24.333,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 12
+  },
+  {
+   "t": 24.833,
+   "type": "hit",
+   "x": 682.1864576764937,
+   "y": 267.75233281647445,
+   "pts": 484,
+   "mult": 2,
+   "bullseye": false,
+   "combo": 13
+  },
+  {
+   "t": 25.133,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 13
+  },
+  {
+   "t": 25.567,
+   "type": "hit",
+   "x": 850.7497697606783,
+   "y": 566.7431758968673,
+   "pts": 588,
+   "mult": 2,
+   "bullseye": true,
+   "combo": 14
+  },
+  {
+   "t": 25.967,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 14
+  },
+  {
+   "t": 26.4,
+   "type": "hit",
+   "x": 603.295664901601,
+   "y": 425.5719656440276,
+   "pts": 486,
+   "mult": 2,
+   "bullseye": false,
+   "combo": 15
+  },
+  {
+   "t": 26.733,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 15
+  },
+  {
+   "t": 27.2,
+   "type": "combo",
+   "mult": 3,
+   "x": 202.77405900809916,
+   "y": 189.51835063025487,
+   "combo": 16
+  },
+  {
+   "t": 27.2,
+   "type": "hit",
+   "x": 201.21090845115293,
+   "y": 184.40517687538969,
+   "pts": 873,
+   "mult": 3,
+   "bullseye": true,
+   "combo": 16
+  },
+  {
+   "t": 27.533,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 16
+  },
+  {
+   "t": 28.033,
+   "type": "hit",
+   "x": 874.029455934595,
+   "y": 485.5168258673535,
+   "pts": 867,
+   "mult": 3,
+   "bullseye": true,
+   "combo": 17
+  },
+  {
+   "t": 28.3,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 17
+  },
+  {
+   "t": 28.7,
+   "type": "hit",
+   "x": 900.2176920431227,
+   "y": 221.55556430608144,
+   "pts": 732,
+   "mult": 3,
+   "bullseye": false,
+   "combo": 18
+  },
+  {
+   "t": 29.033,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 18
+  },
+  {
+   "t": 29.5,
+   "type": "hit",
+   "x": 354.9140070009029,
+   "y": 265.39800750742376,
+   "pts": 873,
+   "mult": 3,
+   "bullseye": true,
+   "combo": 19
+  },
+  {
+   "t": 29.8,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 19
+  },
+  {
+   "t": 30.267,
+   "type": "hit",
+   "x": 438.51756121161236,
+   "y": 534.121576598347,
+   "pts": 720,
+   "mult": 3,
+   "bullseye": false,
+   "combo": 20
+  },
+  {
+   "t": 30.5,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 20
+  },
+  {
+   "t": 31.033,
+   "type": "hit",
+   "x": 966.3718283555032,
+   "y": 285.8324423569758,
+   "pts": 861,
+   "mult": 3,
+   "bullseye": true,
+   "combo": 21
+  },
+  {
+   "t": 31.233,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 21
+  },
+  {
+   "t": 31.767,
+   "type": "hit",
+   "x": 279.0453576119652,
+   "y": 389.78957897040095,
+   "pts": 708,
+   "mult": 3,
+   "bullseye": false,
+   "combo": 22
+  },
+  {
+   "t": 31.933,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 22
+  },
+  {
+   "t": 32.367,
+   "type": "hit",
+   "x": 454.50665027635296,
+   "y": 611.9212017805261,
+   "pts": 873,
+   "mult": 3,
+   "bullseye": true,
+   "combo": 23
+  },
+  {
+   "t": 32.633,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 23
+  },
+  {
+   "t": 33.167,
+   "type": "hit",
+   "x": 286.7418989444361,
+   "y": 229.8338445064489,
+   "pts": 708,
+   "mult": 3,
+   "bullseye": false,
+   "combo": 24
+  },
+  {
+   "t": 33.3,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 24
+  },
+  {
+   "t": 33.767,
+   "type": "hit",
+   "x": 713.3593454458781,
+   "y": 372.1803340299449,
+   "pts": 714,
+   "mult": 3,
+   "bullseye": false,
+   "combo": 25
+  },
+  {
+   "t": 33.967,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 25
+  },
+  {
+   "t": 34.4,
+   "type": "hit",
+   "x": 1162.3753585007958,
+   "y": 295.2051869543874,
+   "pts": 714,
+   "mult": 3,
+   "bullseye": false,
+   "combo": 26
+  },
+  {
+   "t": 34.6,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 26
+  },
+  {
+   "t": 35.1,
+   "type": "hit",
+   "x": 178.132930091635,
+   "y": 399.49438745332566,
+   "pts": 858,
+   "mult": 3,
+   "bullseye": true,
+   "combo": 27
+  },
+  {
+   "t": 35.267,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 27
+  },
+  {
+   "t": 35.733,
+   "type": "hit",
+   "x": 696.6199189936236,
+   "y": 166.56695004083787,
+   "pts": 861,
+   "mult": 3,
+   "bullseye": true,
+   "combo": 28
+  },
+  {
+   "t": 35.933,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 28
+  },
+  {
+   "t": 36.467,
+   "type": "hit",
+   "x": 349.56476780270464,
+   "y": 359.8413680912889,
+   "pts": 702,
+   "mult": 3,
+   "bullseye": false,
+   "combo": 29
+  },
+  {
+   "t": 36.567,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 29
+  },
+  {
+   "t": 37.1,
+   "type": "hit",
+   "x": 898.3879407941681,
+   "y": 171.08317788062158,
+   "pts": 699,
+   "mult": 3,
+   "bullseye": false,
+   "combo": 30
+  },
+  {
+   "t": 37.167,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 30
+  },
+  {
+   "t": 37.667,
+   "type": "hit",
+   "x": 150.84634655509925,
+   "y": 351.4098799337005,
+   "pts": 702,
+   "mult": 3,
+   "bullseye": false,
+   "combo": 31
+  },
+  {
+   "t": 37.767,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 31
+  },
+  {
+   "t": 38.267,
+   "type": "hit",
+   "x": 352.9437012644039,
+   "y": 574.3404737118551,
+   "pts": 702,
+   "mult": 3,
+   "bullseye": false,
+   "combo": 32
+  },
+  {
+   "t": 38.367,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 32
+  },
+  {
+   "t": 38.833,
+   "type": "hit",
+   "x": 435.2959734933535,
+   "y": 292.2273489631628,
+   "pts": 705,
+   "mult": 3,
+   "bullseye": false,
+   "combo": 33
+  },
+  {
+   "t": 38.967,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 33
+  },
+  {
+   "t": 39.433,
+   "type": "hit",
+   "x": 619.1446484199769,
+   "y": 157.25984327098445,
+   "pts": 702,
+   "mult": 3,
+   "bullseye": false,
+   "combo": 34
+  },
+  {
+   "t": 39.533,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 34
+  },
+  {
+   "t": 39.967,
+   "type": "hit",
+   "x": 1050.876477315729,
+   "y": 325.9661779065284,
+   "pts": 708,
+   "mult": 3,
+   "bullseye": false,
+   "combo": 35
+  },
+  {
+   "t": 40.1,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 35
+  },
+  {
+   "t": 40.167,
+   "type": "warn",
+   "pts": 5,
+   "combo": 35
+  },
+  {
+   "t": 40.633,
+   "type": "hit",
+   "x": 350.29173330129055,
+   "y": 417.8642298102236,
+   "pts": 690,
+   "mult": 3,
+   "bullseye": false,
+   "combo": 36
+  },
+  {
+   "t": 40.633,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 36
+  },
+  {
+   "t": 41.167,
+   "type": "hit",
+   "x": 1137.1746286478376,
+   "y": 394.22385678222315,
+   "pts": 696,
+   "mult": 3,
+   "bullseye": false,
+   "combo": 37
+  },
+  {
+   "t": 41.233,
+   "type": "warn",
+   "pts": 4,
+   "combo": 37
+  },
+  {
+   "t": 41.233,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 37
+  },
+  {
+   "t": 41.7,
+   "type": "hit",
+   "x": 673.8205685790845,
+   "y": 428.97376900354976,
+   "pts": 852,
+   "mult": 3,
+   "bullseye": true,
+   "combo": 38
+  },
+  {
+   "t": 41.833,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 38
+  },
+  {
+   "t": 42.3,
+   "type": "warn",
+   "pts": 3,
+   "combo": 38
+  },
+  {
+   "t": 42.3,
+   "type": "hit",
+   "x": 1046.2080635648608,
+   "y": 238.26993523376035,
+   "pts": 849,
+   "mult": 3,
+   "bullseye": true,
+   "combo": 39
+  },
+  {
+   "t": 42.433,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 39
+  },
+  {
+   "t": 42.9,
+   "type": "hit",
+   "x": 669.878493007359,
+   "y": 316.011253236996,
+   "pts": 849,
+   "mult": 3,
+   "bullseye": true,
+   "combo": 40
+  },
+  {
+   "t": 43,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 40
+  },
+  {
+   "t": 43.433,
+   "type": "warn",
+   "pts": 2,
+   "combo": 41
+  },
+  {
+   "t": 43.433,
+   "type": "hit",
+   "x": 1069.9731005070823,
+   "y": 180.98771135275956,
+   "pts": 705,
+   "mult": 3,
+   "bullseye": false,
+   "combo": 41
+  },
+  {
+   "t": 43.567,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 41
+  },
+  {
+   "t": 44.067,
+   "type": "hit",
+   "x": 200.42157848435386,
+   "y": 259.32868343288135,
+   "pts": 837,
+   "mult": 3,
+   "bullseye": true,
+   "combo": 42
+  },
+  {
+   "t": 44.067,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 42
+  },
+  {
+   "t": 44.533,
+   "type": "warn",
+   "pts": 1,
+   "combo": 42
+  },
+  {
+   "t": 44.667,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 42
+  },
+  {
+   "t": 44.733,
+   "type": "hit",
+   "x": 1125.0749834133608,
+   "y": 483.82908269019447,
+   "pts": 822,
+   "mult": 3,
+   "bullseye": true,
+   "combo": 43
+  },
+  {
+   "t": 45.2,
+   "type": "hit",
+   "x": 685.4090445794617,
+   "y": 232.95445284825115,
+   "pts": 693,
+   "mult": 3,
+   "bullseye": false,
+   "combo": 44
+  },
+  {
+   "t": 45.267,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 44
+  },
+  {
+   "t": 45.633,
+   "type": "stage",
+   "stage": 1,
+   "combo": 44
+  },
+  {
+   "t": 46.233,
+   "type": "spawn",
+   "kind": "wisp",
+   "combo": 44
+  },
+  {
+   "t": 47.6,
+   "type": "pop",
+   "x": 707.2639173649318,
+   "y": 411.8347268562338,
+   "pts": 750,
+   "mult": 3,
+   "combo": 45
+  },
+  {
+   "t": 47.733,
+   "type": "spawn",
+   "kind": "wisp",
+   "combo": 45
+  },
+  {
+   "t": 49.2,
+   "type": "pop",
+   "x": 259.600718905137,
+   "y": 557.5160981869793,
+   "pts": 750,
+   "mult": 3,
+   "combo": 46
+  },
+  {
+   "t": 49.467,
+   "type": "spawn",
+   "kind": "wisp",
+   "combo": 46
+  },
+  {
+   "t": 50.9,
+   "type": "pop",
+   "x": 785.0107299637465,
+   "y": 401.0404188574266,
+   "pts": 750,
+   "mult": 3,
+   "combo": 47
+  },
+  {
+   "t": 51,
+   "type": "spawn",
+   "kind": "wisp",
+   "combo": 47
+  },
+  {
+   "t": 52.367,
+   "type": "pop",
+   "x": 575.0868432965462,
+   "y": 337.33887005234595,
+   "pts": 750,
+   "mult": 3,
+   "combo": 48
+  },
+  {
+   "t": 52.5,
+   "type": "spawn",
+   "kind": "wisp",
+   "combo": 48
+  },
+  {
+   "t": 54,
+   "type": "pop",
+   "x": 1121.8226013016188,
+   "y": 275.3463338316119,
+   "pts": 750,
+   "mult": 3,
+   "combo": 49
+  },
+  {
+   "t": 54.233,
+   "type": "spawn",
+   "kind": "wisp",
+   "combo": 49
+  },
+  {
+   "t": 55.7,
+   "type": "pop",
+   "x": 622.6402897992702,
+   "y": 255.7016331935717,
+   "pts": 750,
+   "mult": 3,
+   "combo": 50
+  },
+  {
+   "t": 55.7,
+   "type": "spawn",
+   "kind": "wisp",
+   "combo": 50
+  },
+  {
+   "t": 57.3,
+   "type": "pop",
+   "x": 1129.045871551297,
+   "y": 494.0387949818065,
+   "pts": 750,
+   "mult": 3,
+   "combo": 51
+  },
+  {
+   "t": 57.5,
+   "type": "spawn",
+   "kind": "wisp",
+   "combo": 51
+  },
+  {
+   "t": 59,
+   "type": "pop",
+   "x": 540.1864040127223,
+   "y": 514.4703528464935,
+   "pts": 750,
+   "mult": 3,
+   "combo": 52
+  },
+  {
+   "t": 59.233,
+   "type": "spawn",
+   "kind": "wisp",
+   "combo": 52
+  },
+  {
+   "t": 60.767,
+   "type": "pop",
+   "x": 148.60804279772788,
+   "y": 203.8534502254628,
+   "pts": 750,
+   "mult": 3,
+   "combo": 53
+  },
+  {
+   "t": 60.967,
+   "type": "spawn",
+   "kind": "wisp",
+   "combo": 53
+  },
+  {
+   "t": 61.333,
+   "type": "spawn",
+   "kind": "wisp",
+   "combo": 53
+  },
+  {
+   "t": 62.567,
+   "type": "pop",
+   "x": 832.6569560883635,
+   "y": 539.2929668893834,
+   "pts": 750,
+   "mult": 3,
+   "combo": 54
+  },
+  {
+   "t": 62.567,
+   "type": "spawn",
+   "kind": "wisp",
+   "combo": 54
+  },
+  {
+   "t": 64,
+   "type": "pop",
+   "x": 262.2259474471877,
+   "y": 570.6958994862448,
+   "pts": 750,
+   "mult": 3,
+   "combo": 55
+  },
+  {
+   "t": 64.133,
+   "type": "spawn",
+   "kind": "wisp",
+   "combo": 55
+  },
+  {
+   "t": 65.367,
+   "type": "pop",
+   "x": 646.2544817598326,
+   "y": 171.61030359280153,
+   "pts": 750,
+   "mult": 3,
+   "combo": 56
+  },
+  {
+   "t": 65.367,
+   "type": "spawn",
+   "kind": "wisp",
+   "combo": 56
+  },
+  {
+   "t": 66.767,
+   "type": "pop",
+   "x": 444.5695403493894,
+   "y": 229.53903892270165,
+   "pts": 750,
+   "mult": 3,
+   "combo": 57
+  },
+  {
+   "t": 66.967,
+   "type": "spawn",
+   "kind": "wisp",
+   "combo": 57
+  },
+  {
+   "t": 68.167,
+   "type": "pop",
+   "x": 908.955559692832,
+   "y": 173.6326701356984,
+   "pts": 750,
+   "mult": 3,
+   "combo": 58
+  },
+  {
+   "t": 68.267,
+   "type": "spawn",
+   "kind": "wisp",
+   "combo": 58
+  },
+  {
+   "t": 69.567,
+   "type": "pop",
+   "x": 1036.0715433438527,
+   "y": 275.42416427417896,
+   "pts": 750,
+   "mult": 3,
+   "combo": 59
+  },
+  {
+   "t": 69.767,
+   "type": "spawn",
+   "kind": "wisp",
+   "combo": 59
+  },
+  {
+   "t": 71.1,
+   "type": "pop",
+   "x": 175.01287464581034,
+   "y": 284.72854559620635,
+   "pts": 750,
+   "mult": 3,
+   "combo": 60
+  },
+  {
+   "t": 71.3,
+   "type": "spawn",
+   "kind": "wisp",
+   "combo": 60
+  },
+  {
+   "t": 71.7,
+   "type": "warn",
+   "pts": 5,
+   "combo": 60
+  },
+  {
+   "t": 72.6,
+   "type": "pop",
+   "x": 523.741733059487,
+   "y": 169.37943570530066,
+   "pts": 750,
+   "mult": 3,
+   "combo": 61
+  },
+  {
+   "t": 72.767,
+   "type": "warn",
+   "pts": 4,
+   "combo": 61
+  },
+  {
+   "t": 72.8,
+   "type": "spawn",
+   "kind": "wisp",
+   "combo": 61
+  },
+  {
+   "t": 73.767,
+   "type": "warn",
+   "pts": 3,
+   "combo": 61
+  },
+  {
+   "t": 74.067,
+   "type": "pop",
+   "x": 988.1154474436204,
+   "y": 528.3811292160266,
+   "pts": 750,
+   "mult": 3,
+   "combo": 62
+  },
+  {
+   "t": 74.333,
+   "type": "spawn",
+   "kind": "wisp",
+   "combo": 62
+  },
+  {
+   "t": 74.833,
+   "type": "warn",
+   "pts": 2,
+   "combo": 62
+  },
+  {
+   "t": 75.567,
+   "type": "pop",
+   "x": 196.97736278524943,
+   "y": 338.9006660575382,
+   "pts": 750,
+   "mult": 3,
+   "combo": 63
+  },
+  {
+   "t": 75.833,
+   "type": "spawn",
+   "kind": "wisp",
+   "combo": 63
+  },
+  {
+   "t": 75.9,
+   "type": "warn",
+   "pts": 1,
+   "combo": 63
+  },
+  {
+   "t": 76.9,
+   "type": "stage",
+   "stage": 2,
+   "combo": 63
+  },
+  {
+   "t": 77.5,
+   "type": "spawn",
+   "kind": "decoy",
+   "combo": 63
+  },
+  {
+   "t": 78.233,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 63
+  },
+  {
+   "t": 78.733,
+   "type": "hit",
+   "x": 347.20536470820593,
+   "y": 283.7214239373774,
+   "pts": 720,
+   "mult": 3,
+   "bullseye": false,
+   "combo": 64
+  },
+  {
+   "t": 79,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 64
+  },
+  {
+   "t": 79.433,
+   "type": "hit",
+   "x": 693.2279396396182,
+   "y": 378.6232782053912,
+   "pts": 732,
+   "mult": 3,
+   "bullseye": false,
+   "combo": 65
+  },
+  {
+   "t": 79.767,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 65
+  },
+  {
+   "t": 80.233,
+   "type": "dodged",
+   "x": 132.00613701963243,
+   "y": 560.117166622175,
+   "combo": 65
+  },
+  {
+   "t": 80.267,
+   "type": "hit",
+   "x": 262.3516754138195,
+   "y": 417.540999702122,
+   "pts": 870,
+   "mult": 3,
+   "bullseye": true,
+   "combo": 66
+  },
+  {
+   "t": 80.533,
+   "type": "spawn",
+   "kind": "decoy",
+   "combo": 66
+  },
+  {
+   "t": 81.267,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 66
+  },
+  {
+   "t": 81.767,
+   "type": "hit",
+   "x": 686.3428523230834,
+   "y": 295.59319182455016,
+   "pts": 720,
+   "mult": 3,
+   "bullseye": false,
+   "combo": 67
+  },
+  {
+   "t": 82,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 67
+  },
+  {
+   "t": 82.5,
+   "type": "hit",
+   "x": 331.01664410958654,
+   "y": 169.48810735681718,
+   "pts": 720,
+   "mult": 3,
+   "bullseye": false,
+   "combo": 68
+  },
+  {
+   "t": 82.733,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 68
+  },
+  {
+   "t": 83.2,
+   "type": "hit",
+   "x": 759.6547550813925,
+   "y": 438.87158145463286,
+   "pts": 873,
+   "mult": 3,
+   "bullseye": true,
+   "combo": 69
+  },
+  {
+   "t": 83.3,
+   "type": "dodged",
+   "x": 1147.9620157596123,
+   "y": 338.30642023475934,
+   "combo": 69
+  },
+  {
+   "t": 83.5,
+   "type": "spawn",
+   "kind": "gold",
+   "combo": 69
+  },
+  {
+   "t": 83.9,
+   "type": "gold",
+   "x": 418.4401284698397,
+   "y": 271.95809281850234,
+   "pts": 1350,
+   "mult": 3,
+   "bullseye": false,
+   "combo": 70
+  },
+  {
+   "t": 84.3,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 70
+  },
+  {
+   "t": 84.8,
+   "type": "hit",
+   "x": 656.1644525039346,
+   "y": 605.1286646918081,
+   "pts": 717,
+   "mult": 3,
+   "bullseye": false,
+   "combo": 71
+  },
+  {
+   "t": 85,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 71
+  },
+  {
+   "t": 85.467,
+   "type": "hit",
+   "x": 397.45467329679354,
+   "y": 481.5142621819484,
+   "pts": 873,
+   "mult": 3,
+   "bullseye": true,
+   "combo": 72
+  },
+  {
+   "t": 85.767,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 72
+  },
+  {
+   "t": 86.167,
+   "type": "hit",
+   "x": 252.99371418141197,
+   "y": 394.48068102677917,
+   "pts": 729,
+   "mult": 3,
+   "bullseye": false,
+   "combo": 73
+  },
+  {
+   "t": 86.467,
+   "type": "spawn",
+   "kind": "decoy",
+   "combo": 73
+  },
+  {
+   "t": 87.133,
+   "type": "spawn",
+   "kind": "decoy",
+   "combo": 73
+  },
+  {
+   "t": 87.767,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 73
+  },
+  {
+   "t": 88.267,
+   "type": "hit",
+   "x": 751.0359257361824,
+   "y": 249.20318131346596,
+   "pts": 864,
+   "mult": 3,
+   "bullseye": true,
+   "combo": 74
+  },
+  {
+   "t": 88.5,
+   "type": "spawn",
+   "kind": "decoy",
+   "combo": 74
+  },
+  {
+   "t": 88.933,
+   "type": "dodged",
+   "x": 840.3169738501534,
+   "y": 346.1486213766996,
+   "combo": 74
+  },
+  {
+   "t": 89.133,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 74
+  },
+  {
+   "t": 89.567,
+   "type": "dodged",
+   "x": 616.0353343478415,
+   "y": 432.4511806514555,
+   "combo": 74
+  },
+  {
+   "t": 89.567,
+   "type": "hit",
+   "x": 421.08689159350604,
+   "y": 377.78101252825405,
+   "pts": 867,
+   "mult": 3,
+   "bullseye": true,
+   "combo": 75
+  },
+  {
+   "t": 89.833,
+   "type": "spawn",
+   "kind": "decoy",
+   "combo": 75
+  },
+  {
+   "t": 90.433,
+   "type": "spawn",
+   "kind": "decoy",
+   "combo": 75
+  },
+  {
+   "t": 90.867,
+   "type": "dodged",
+   "x": 727.2702186230587,
+   "y": 368.0646302313143,
+   "combo": 75
+  },
+  {
+   "t": 91.067,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 75
+  },
+  {
+   "t": 91.533,
+   "type": "hit",
+   "x": 153.20582542710576,
+   "y": 225.78363659261169,
+   "pts": 861,
+   "mult": 3,
+   "bullseye": true,
+   "combo": 76
+  },
+  {
+   "t": 91.733,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 76
+  },
+  {
+   "t": 92.133,
+   "type": "dodged",
+   "x": 900.7404121439637,
+   "y": 234.89611466301787,
+   "combo": 76
+  },
+  {
+   "t": 92.2,
+   "type": "hit",
+   "x": 108.27208876708038,
+   "y": 516.6251409316183,
+   "pts": 858,
+   "mult": 3,
+   "bullseye": true,
+   "combo": 77
+  },
+  {
+   "t": 92.367,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 77
+  },
+  {
+   "t": 92.767,
+   "type": "dodged",
+   "x": 136.1703985377024,
+   "y": 332.93687319093453,
+   "combo": 77
+  },
+  {
+   "t": 92.9,
+   "type": "hit",
+   "x": 1160.6978607619426,
+   "y": 187.7691751339387,
+   "pts": 852,
+   "mult": 3,
+   "bullseye": true,
+   "combo": 78
+  },
+  {
+   "t": 93.033,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 78
+  },
+  {
+   "t": 93.533,
+   "type": "hit",
+   "x": 805.0998585559483,
+   "y": 466.64517176632194,
+   "pts": 855,
+   "mult": 3,
+   "bullseye": true,
+   "combo": 79
+  },
+  {
+   "t": 93.667,
+   "type": "spawn",
+   "kind": "decoy",
+   "combo": 79
+  },
+  {
+   "t": 94.233,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 79
+  },
+  {
+   "t": 94.633,
+   "type": "hit",
+   "x": 539.715123210213,
+   "y": 382.128768816988,
+   "pts": 867,
+   "mult": 3,
+   "bullseye": true,
+   "combo": 80
+  },
+  {
+   "t": 94.833,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 80
+  },
+  {
+   "t": 95.3,
+   "type": "hit",
+   "x": 744.1154700931621,
+   "y": 392.1463872372725,
+   "pts": 858,
+   "mult": 3,
+   "bullseye": true,
+   "combo": 81
+  },
+  {
+   "t": 95.467,
+   "type": "spawn",
+   "kind": "gold",
+   "combo": 81
+  },
+  {
+   "t": 95.833,
+   "type": "dodged",
+   "x": 662.214407295115,
+   "y": 608.2836306450326,
+   "combo": 81
+  },
+  {
+   "t": 95.9,
+   "type": "gold",
+   "x": 822.2520561087877,
+   "y": 134.3836432476528,
+   "pts": 1350,
+   "mult": 3,
+   "bullseye": false,
+   "combo": 82
+  },
+  {
+   "t": 96.067,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 82
+  },
+  {
+   "t": 96.6,
+   "type": "hit",
+   "x": 438.1201827205966,
+   "y": 500.3307790928292,
+   "pts": 696,
+   "mult": 3,
+   "bullseye": false,
+   "combo": 83
+  },
+  {
+   "t": 96.633,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 83
+  },
+  {
+   "t": 97.033,
+   "type": "hit",
+   "x": 653.1606622923503,
+   "y": 421.8960914804021,
+   "pts": 714,
+   "mult": 3,
+   "bullseye": false,
+   "combo": 84
+  },
+  {
+   "t": 97.2,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 84
+  },
+  {
+   "t": 97.733,
+   "type": "spawn",
+   "kind": "decoy",
+   "combo": 84
+  },
+  {
+   "t": 97.733,
+   "type": "hit",
+   "x": 1169.0510752255736,
+   "y": 570.8347028104231,
+   "pts": 840,
+   "mult": 3,
+   "bullseye": true,
+   "combo": 85
+  },
+  {
+   "t": 98.3,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 85
+  },
+  {
+   "t": 98.8,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 85
+  },
+  {
+   "t": 98.833,
+   "type": "hit",
+   "x": 649.8780499665223,
+   "y": 389.13028680639013,
+   "pts": 687,
+   "mult": 3,
+   "bullseye": false,
+   "combo": 86
+  },
+  {
+   "t": 99.3,
+   "type": "hit",
+   "x": 592.196810321246,
+   "y": 186.25401323413428,
+   "pts": 699,
+   "mult": 3,
+   "bullseye": false,
+   "combo": 87
+  },
+  {
+   "t": 99.367,
+   "type": "spawn",
+   "kind": "decoy",
+   "combo": 87
+  },
+  {
+   "t": 99.667,
+   "type": "dodged",
+   "x": 686.7844001478508,
+   "y": 266.4936796011632,
+   "combo": 87
+  },
+  {
+   "t": 99.867,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 87
+  },
+  {
+   "t": 100.333,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 87
+  },
+  {
+   "t": 100.4,
+   "type": "hit",
+   "x": 907.7024503940638,
+   "y": 547.455646659382,
+   "pts": 834,
+   "mult": 3,
+   "bullseye": true,
+   "combo": 88
+  },
+  {
+   "t": 100.9,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 88
+  },
+  {
+   "t": 100.9,
+   "type": "hit",
+   "x": 1011.0729590160254,
+   "y": 197.65890302888354,
+   "pts": 687,
+   "mult": 3,
+   "bullseye": false,
+   "combo": 89
+  },
+  {
+   "t": 101.233,
+   "type": "dodged",
+   "x": 123.06826979689734,
+   "y": 260.23429338258865,
+   "combo": 89
+  },
+  {
+   "t": 101.4,
+   "type": "spawn",
+   "kind": "decoy",
+   "combo": 89
+  },
+  {
+   "t": 101.433,
+   "type": "hit",
+   "x": 549.5618963504751,
+   "y": 618.8112381418018,
+   "pts": 684,
+   "mult": 3,
+   "bullseye": false,
+   "combo": 90
+  },
+  {
+   "t": 101.9,
+   "type": "spawn",
+   "kind": "decoy",
+   "combo": 90
+  },
+  {
+   "t": 102.367,
+   "type": "spawn",
+   "kind": "decoy",
+   "combo": 90
+  },
+  {
+   "t": 102.833,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 90
+  },
+  {
+   "t": 103.1,
+   "type": "dodged",
+   "x": 297.87291735293434,
+   "y": 355.89873243954605,
+   "combo": 90
+  },
+  {
+   "t": 103.267,
+   "type": "spawn",
+   "kind": "decoy",
+   "combo": 90
+  },
+  {
+   "t": 103.367,
+   "type": "warn",
+   "pts": 5,
+   "combo": 90
+  },
+  {
+   "t": 103.4,
+   "type": "hit",
+   "x": 1153.5623178038616,
+   "y": 228.497645830036,
+   "pts": 669,
+   "mult": 3,
+   "bullseye": false,
+   "combo": 91
+  },
+  {
+   "t": 103.567,
+   "type": "dodged",
+   "x": 349.5507323692758,
+   "y": 204.7546294081784,
+   "combo": 91
+  },
+  {
+   "t": 103.767,
+   "type": "spawn",
+   "kind": "decoy",
+   "combo": 91
+  },
+  {
+   "t": 104,
+   "type": "dodged",
+   "x": 173.2268483849585,
+   "y": 244.3493024044442,
+   "combo": 91
+  },
+  {
+   "t": 104.2,
+   "type": "spawn",
+   "kind": "decoy",
+   "combo": 91
+  },
+  {
+   "t": 104.4,
+   "type": "warn",
+   "pts": 4,
+   "combo": 91
+  },
+  {
+   "t": 104.667,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 91
+  },
+  {
+   "t": 104.9,
+   "type": "dodged",
+   "x": 467.9749943937003,
+   "y": 552.625581135612,
+   "combo": 91
+  },
+  {
+   "t": 105.1,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 91
+  },
+  {
+   "t": 105.133,
+   "type": "hit",
+   "x": 337.6149248783897,
+   "y": 402.1761270566719,
+   "pts": 684,
+   "mult": 3,
+   "bullseye": false,
+   "combo": 92
+  },
+  {
+   "t": 105.367,
+   "type": "dodged",
+   "x": 1086.783705578357,
+   "y": 389.11918154278806,
+   "combo": 92
+  },
+  {
+   "t": 105.433,
+   "type": "warn",
+   "pts": 3,
+   "combo": 92
+  },
+  {
+   "t": 105.567,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 92
+  },
+  {
+   "t": 105.6,
+   "type": "hit",
+   "x": 473.04610566318945,
+   "y": 139.00373499137493,
+   "pts": 834,
+   "mult": 3,
+   "bullseye": true,
+   "combo": 93
+  },
+  {
+   "t": 105.867,
+   "type": "dodged",
+   "x": 145.0581175426753,
+   "y": 440.81921968706956,
+   "combo": 93
+  },
+  {
+   "t": 106.067,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 93
+  },
+  {
+   "t": 106.2,
+   "type": "hit",
+   "x": 934.9852782489243,
+   "y": 164.71918547397155,
+   "pts": 816,
+   "mult": 3,
+   "bullseye": true,
+   "combo": 94
+  },
+  {
+   "t": 106.567,
+   "type": "warn",
+   "pts": 2,
+   "combo": 94
+  },
+  {
+   "t": 106.567,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 94
+  },
+  {
+   "t": 106.7,
+   "type": "hit",
+   "x": 146.15805056583173,
+   "y": 421.69555229545597,
+   "pts": 663,
+   "mult": 3,
+   "bullseye": false,
+   "combo": 95
+  },
+  {
+   "t": 107.033,
+   "type": "spawn",
+   "kind": "decoy",
+   "combo": 95
+  },
+  {
+   "t": 107.133,
+   "type": "hit",
+   "x": 650.2830191473985,
+   "y": 180.57379979539638,
+   "pts": 816,
+   "mult": 3,
+   "bullseye": true,
+   "combo": 96
+  },
+  {
+   "t": 107.533,
+   "type": "spawn",
+   "kind": "decoy",
+   "combo": 96
+  },
+  {
+   "t": 107.667,
+   "type": "warn",
+   "pts": 1,
+   "combo": 96
+  },
+  {
+   "t": 107.967,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 96
+  },
+  {
+   "t": 108.367,
+   "type": "hit",
+   "x": 495.83963205749643,
+   "y": 394.84722292079846,
+   "pts": 693,
+   "mult": 3,
+   "bullseye": false,
+   "combo": 97
+  },
+  {
+   "t": 108.433,
+   "type": "spawn",
+   "kind": "orb",
+   "combo": 97
+  },
+  {
+   "t": 108.633,
+   "type": "dodged",
+   "x": 966.2313410348768,
+   "y": 198.63144492975667,
+   "combo": 97
+  }
+ ],
+ "total": 117,
+ "saved": {
+  "entry": {
+   "initials": "SKY",
+   "score": 91739,
+   "rank": "SKYBOUND",
+   "accuracy": 100,
+   "reactionMs": 478,
+   "day": "2026-11-27",
+   "ts": 1795773069641
+  },
+  "saved": true,
+  "todayPlace": 2,
+  "allTimePlace": 2,
+  "todayCount": 7
+ },
+ "cardUrl": "http://localhost:36701/card.html#c=1.SKY.2026-11-27.91739.100.478.57.100.97.93.57.87.100"
+}

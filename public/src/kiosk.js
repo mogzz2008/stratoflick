@@ -21,6 +21,12 @@ export function createKiosk(deps) {
   const seed = deps.seed || (() => (Math.random() * 2 ** 31) | 0);
   let attractN = 0;
 
+  /**
+   * @typedef {{screen: Screen, game: import('./sim.js').Game | null, idle: number, initials: {chars: string[], cursor: number},
+   *   summary: import('./sim.js').Summary | null, saved: import('./leaderboard.js').AddResult | null, previewPlace: number,
+   *   attractGame: import('./sim.js').Game | null, attractBot: ReturnType<typeof createBot> | null}} KioskState
+   * @returns {KioskState}
+   */
   const fresh = () => ({
     /** @type {Screen} */ screen: 'title',
     /** @type {import('./sim.js').Game | null} */ game: null,

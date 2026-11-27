@@ -1,0 +1,18 @@
+[
+ {"id":"l00","at":"title+0.3","text":"Ninety seconds. Three skills. One leaderboard. This is STRATOFLICK!"},
+ {"id":"l01","at":"attract+0.6","text":"When nobody's playing, it plays itself: a live demo run that pulls the line in."},
+ {"id":"l02","at":"start+0.4","text":"One click and you're in. No tutorial. Three, two, one."},
+ {"id":"l03","at":"stage0+0.8","text":"Trial one: FLICK! Snap to the orbs. Faster hits and dead-center bullseyes score more, and every eight clean hits pumps your combo."},
+ {"id":"l04","at":"stage0+14","text":"Miss, or let an orb fade, and the streak is gone. Every click counts."},
+ {"id":"l05","at":"stage1+0.6","text":"Trial two: TRACK! Ride the wisp to drain it. It speeds up and turns, so stay glued to it."},
+ {"id":"l06","at":"stage1+15","text":"This is the same tracking skill you use on a strafing opponent."},
+ {"id":"l07","at":"stage2+0.6","text":"Trial three: STORM! Blue and gold are points. Red storm cells cost three hundred and your whole streak."},
+ {"id":"l08","at":"stage2+15","text":"Gold stars are rare and worth a fortune. Lightning flashes, the clock ticks down. Hold your nerve!"},
+ {"id":"l09","at":"results+0.3","text":"Time! You get a rank, a four-skill profile, and a coaching tip for your weakest skill."},
+ {"id":"l10","at":"saved+0.2","text":"Punch in three initials, and the QR code puts your stat card on your phone."},
+ {"id":"l11","at":"board+0.3","text":"A second screen shows the live booth leaderboard. It's stored on the booth PC, so it runs with zero Wi-Fi."},
+ {"id":"l12","at":"booth+0.3","text":"It's built for a real event floor: one-key reset for the next player, idle auto-reset, mouse, touch and gamepad, at sixty frames per second."},
+ {"id":"l13","at":"jetbrains+0.3","text":"Built with IntelliJ IDEA. Three headless inspection passes took a hundred eighty-seven findings down to zero real ones, including a swapped parameter in the docs."},
+ {"id":"l14","at":"balance+0.3","text":"An AI coding agent wrote four hundred bot playtests per change. First-timers went from six percent of a pro's score to fifteen, and luck stopped deciding runs."},
+ {"id":"l15","at":"end+0.2","text":"STRATOFLICK. Step up, flick fast, own the sky!"}
+]
