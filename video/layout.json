@@ -1,5 +1,5 @@
 {
- "total": 162.16000000000005,
+ "total": 162.20800000000006,
  "hold": 1.612000000000009,
  "marks": {
   "title": 0,
@@ -22,12 +22,12 @@
   {
    "id": "l00",
    "t": 0.3,
-   "len": 5.592,
+   "len": 4.824,
    "text": "Ninety seconds. Three skills. One leaderboard. This is STRATOFLICK!"
   },
   {
    "id": "l01",
-   "t": 6.1419999999999995,
+   "t": 5.374,
    "len": 4.368,
    "text": "When nobody's playing, it plays itself: a live demo run that pulls the line in."
   },
@@ -112,7 +112,7 @@
   {
    "id": "l15",
    "t": 157.82800000000003,
-   "len": 3.432,
+   "len": 3.48,
    "text": "STRATOFLICK. Step up, flick fast, own the sky!"
   }
  ]

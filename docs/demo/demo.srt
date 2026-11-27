@@ -1,9 +1,9 @@
 1
-00:00:00,300 --> 00:00:05,892
+00:00:00,300 --> 00:00:05,124
 Ninety seconds. Three skills. One leaderboard. This is STRATOFLICK!
 
 2
-00:00:06,142 --> 00:00:10,510
+00:00:05,374 --> 00:00:09,742
 When nobody's playing, it plays itself: a live demo run that pulls the line in.
 
 3
@@ -59,5 +59,5 @@ Built with IntelliJ IDEA. Three headless inspection passes took a hundred eighty
 An AI coding agent wrote four hundred bot playtests per change. First-timers went from six percent of a pro's score to fifteen, and luck stopped deciding runs.
 
 16
-00:02:37,828 --> 00:02:41,260
+00:02:37,828 --> 00:02:41,308
 STRATOFLICK. Step up, flick fast, own the sky!
